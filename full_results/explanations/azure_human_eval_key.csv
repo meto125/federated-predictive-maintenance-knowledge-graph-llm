@@ -1,0 +1,16 @@
+item,sample_id,condition
+1,azure-model3-machine15-5311,template
+2,azure-model3-machine26-6405,kg
+3,azure-model4-machine46-5935,kg
+4,azure-model2-machine20-830,no_kg
+5,azure-model3-machine26-6405,no_kg
+6,azure-model4-machine46-5935,no_kg
+7,azure-model3-machine15-5311,no_kg
+8,azure-model3-machine89-16081,template
+9,azure-model2-machine20-830,kg
+10,azure-model3-machine89-16081,no_kg
+11,azure-model2-machine20-830,template
+12,azure-model3-machine89-16081,kg
+13,azure-model4-machine46-5935,template
+14,azure-model3-machine26-6405,template
+15,azure-model3-machine15-5311,kg

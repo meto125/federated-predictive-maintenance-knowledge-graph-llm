@@ -1,0 +1,69 @@
+{
+  "dataset": "cmapss",
+  "backend": "ollama:qwen2.5:3b",
+  "n_samples": 3,
+  "conditions": {
+    "kg": {
+      "valid_json": 1.0,
+      "hallucination_rate": 0.0,
+      "has_hallucination": 0.0,
+      "citation_validity": 1.0,
+      "prediction_faithful": 1.0,
+      "action_precision": 1.0,
+      "n_actions": 1.0,
+      "n": 3
+    },
+    "no_kg": {
+      "valid_json": 1.0,
+      "hallucination_rate": 0.05555555555555555,
+      "has_hallucination": 0.3333333333333333,
+      "citation_validity": 1.0,
+      "prediction_faithful": 1.0,
+      "action_precision": 0.0,
+      "n_actions": 1.6666666666666667,
+      "n": 3
+    },
+    "template": {
+      "valid_json": 1.0,
+      "hallucination_rate": 0.0,
+      "has_hallucination": 0.0,
+      "citation_validity": 1.0,
+      "prediction_faithful": 1.0,
+      "action_precision": 1.0,
+      "n_actions": 5.0,
+      "n": 3
+    }
+  },
+  "tests": {
+    "kg_vs_no_kg": {
+      "n_pairs": 3,
+      "wilcoxon_p": 1.0,
+      "mcnemar_p": 1.0,
+      "discordant": [
+        0,
+        1
+      ],
+      "action_wilcoxon_p": 0.25,
+      "action_mcnemar_p": 0.25,
+      "action_discordant": [
+        3,
+        0
+      ]
+    },
+    "kg_vs_template": {
+      "n_pairs": 3,
+      "wilcoxon_p": 1.0,
+      "mcnemar_p": 1.0,
+      "discordant": [
+        0,
+        0
+      ],
+      "action_wilcoxon_p": 1.0,
+      "action_mcnemar_p": 1.0,
+      "action_discordant": [
+        0,
+        0
+      ]
+    }
+  }
+}

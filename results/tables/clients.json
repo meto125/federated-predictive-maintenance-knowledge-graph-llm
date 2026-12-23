@@ -1,0 +1,227 @@
+{
+  "cmapss": {
+    "dataset": "cmapss",
+    "partition": "natural",
+    "n_clients": 3,
+    "alpha": null,
+    "heterogeneity_js": 1.0,
+    "sensors": [
+      "s2:T24",
+      "s3:T30",
+      "s4:T50",
+      "s7:P30",
+      "s8:Nf",
+      "s9:Nc",
+      "s11:Ps30",
+      "s12:phi",
+      "s13:NRf",
+      "s14:NRc",
+      "s15:BPR",
+      "s17:htBleed",
+      "s20:W31",
+      "s21:W32"
+    ],
+    "sensor_votes": {
+      "FD001": [
+        "s2",
+        "s3",
+        "s4",
+        "s7",
+        "s8",
+        "s9",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "s17",
+        "s20",
+        "s21"
+      ],
+      "FD002": [
+        "s2",
+        "s3",
+        "s4",
+        "s7",
+        "s8",
+        "s9",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "s17",
+        "s20",
+        "s21"
+      ],
+      "FD003": [
+        "s2",
+        "s3",
+        "s4",
+        "s7",
+        "s8",
+        "s9",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s17"
+      ]
+    },
+    "condition_norm": true,
+    "held_out": "FD004",
+    "clients": {
+      "FD001": {
+        "sources": [
+          "FD001"
+        ],
+        "fault_modes": [
+          "HPC degradation"
+        ],
+        "operating_conditions": [
+          0
+        ],
+        "train_engines": 80,
+        "val_engines": 20,
+        "test_engines": 100,
+        "train_windows": 13980,
+        "val_windows": 3751
+      },
+      "FD002": {
+        "sources": [
+          "FD002"
+        ],
+        "fault_modes": [
+          "HPC degradation"
+        ],
+        "operating_conditions": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "train_engines": 208,
+        "val_engines": 52,
+        "test_engines": 259,
+        "train_windows": 36768,
+        "val_windows": 9451
+      },
+      "FD003": {
+        "sources": [
+          "FD003"
+        ],
+        "fault_modes": [
+          "Fan degradation",
+          "HPC degradation"
+        ],
+        "operating_conditions": [
+          0
+        ],
+        "train_engines": 80,
+        "val_engines": 20,
+        "test_engines": 100,
+        "train_windows": 17688,
+        "val_windows": 4132
+      }
+    },
+    "reference": {
+      "constant_rul": 82.69080352783203,
+      "test": {
+        "rmse": 42.45384049982284,
+        "mae": 36.46753559652757,
+        "nasa_score": 119773.72748310292,
+        "n": 459
+      },
+      "held_out": {
+        "rmse": 43.251899939885874,
+        "mae": 37.951399772397934,
+        "nasa_score": 60485.41127290351,
+        "n": 248
+      }
+    }
+  },
+  "azure": {
+    "dataset": "azure",
+    "n_clients": 3,
+    "held_out": "model2",
+    "components": [
+      "comp1",
+      "comp2",
+      "comp3",
+      "comp4"
+    ],
+    "horizon_hours": 24,
+    "clients": {
+      "model1": {
+        "machines": 16,
+        "samples": {
+          "train": 30816,
+          "val": 7680,
+          "test": 7728
+        },
+        "positive_rate_train": 0.028751298785209656,
+        "failure_windows_by_component": {
+          "comp1": 168,
+          "comp2": 208,
+          "comp3": 358,
+          "comp4": 208
+        }
+      },
+      "model3": {
+        "machines": 35,
+        "samples": {
+          "train": 67410,
+          "val": 16800,
+          "test": 16905
+        },
+        "positive_rate_train": 0.01697077602148056,
+        "failure_windows_by_component": {
+          "comp1": 368,
+          "comp2": 472,
+          "comp3": 0,
+          "comp4": 360
+        }
+      },
+      "model4": {
+        "machines": 32,
+        "samples": {
+          "train": 61632,
+          "val": 15360,
+          "test": 15456
+        },
+        "positive_rate_train": 0.014375649392604828,
+        "failure_windows_by_component": {
+          "comp1": 320,
+          "comp2": 422,
+          "comp3": 0,
+          "comp4": 200
+        }
+      },
+      "model2": {
+        "machines": 17,
+        "samples": {
+          "train": 32742,
+          "val": 8160,
+          "test": 8211
+        },
+        "positive_rate_train": 0.026327041909098625,
+        "failure_windows_by_component": {
+          "comp1": 184,
+          "comp2": 216,
+          "comp3": 334,
+          "comp4": 184
+        }
+      }
+    },
+    "reference": {
+      "test": {
+        "pr_auc": 0.017411259934306145
+      },
+      "held_out": {
+        "pr_auc": 0.023870417848229408
+      }
+    }
+  }
+}

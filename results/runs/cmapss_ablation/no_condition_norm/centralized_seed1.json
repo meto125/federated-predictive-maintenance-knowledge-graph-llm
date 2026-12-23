@@ -1,0 +1,211 @@
+{
+  "method": "centralized",
+  "seed": 1,
+  "train_config": {
+    "rounds": 30,
+    "local_epochs": 1,
+    "batch_size": 256,
+    "lr": 0.001,
+    "strategy": "fedavg",
+    "mu": 0.0,
+    "finetune_epochs": 0,
+    "client_fraction": 1.0,
+    "dp_noise_multiplier": 0.0,
+    "dp_clip": 0.0,
+    "dp_delta": 1e-05,
+    "secure_aggregation": false
+  },
+  "best_epoch": 26,
+  "test": {
+    "overall": {
+      "rmse": 15.149125099182129,
+      "mae": 10.893404006958008,
+      "nasa_score": 2190.9561801732957,
+      "n": 459
+    },
+    "by_client": {
+      "centralized": {
+        "rmse": 15.149125099182129,
+        "mae": 10.893404006958008,
+        "nasa_score": 2190.9561801732957,
+        "n": 459
+      }
+    },
+    "by_source": {
+      "FD001": {
+        "rmse": 13.864853858947754,
+        "mae": 9.89028549194336,
+        "nasa_score": 427.0401551228355,
+        "n": 100
+      },
+      "FD002": {
+        "rmse": 15.676935195922852,
+        "mae": 11.576053619384766,
+        "nasa_score": 1056.4038074472235,
+        "n": 259
+      },
+      "FD003": {
+        "rmse": 14.987252235412598,
+        "mae": 10.128458023071289,
+        "nasa_score": 707.5122176032368,
+        "n": 100
+      }
+    }
+  },
+  "held_out": {
+    "mean": {
+      "rmse": 32.89855194091797,
+      "mae": 24.580516815185547,
+      "nasa_score": 12769.987440025168,
+      "n": 248.0
+    },
+    "per_model": [
+      {
+        "rmse": 32.89855194091797,
+        "mae": 24.580516815185547,
+        "nasa_score": 12769.987440025168,
+        "n": 248
+      }
+    ]
+  },
+  "mia_auc": 0.5612003780718335,
+  "n_params": 55873,
+  "seconds": 203.0,
+  "setup": {
+    "dataset": "cmapss",
+    "partition": "natural",
+    "n_clients": 3,
+    "alpha": null,
+    "heterogeneity_js": 1.0,
+    "sensors": [
+      "s2:T24",
+      "s3:T30",
+      "s4:T50",
+      "s7:P30",
+      "s8:Nf",
+      "s9:Nc",
+      "s11:Ps30",
+      "s12:phi",
+      "s13:NRf",
+      "s14:NRc",
+      "s15:BPR",
+      "s17:htBleed",
+      "s20:W31",
+      "s21:W32"
+    ],
+    "sensor_votes": {
+      "FD001": [
+        "s2",
+        "s3",
+        "s4",
+        "s7",
+        "s8",
+        "s9",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "s17",
+        "s20",
+        "s21"
+      ],
+      "FD002": [
+        "s2",
+        "s3",
+        "s4",
+        "s7",
+        "s8",
+        "s9",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "s17",
+        "s20",
+        "s21"
+      ],
+      "FD003": [
+        "s2",
+        "s3",
+        "s4",
+        "s7",
+        "s8",
+        "s9",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s17"
+      ]
+    },
+    "condition_norm": false,
+    "held_out": "FD004",
+    "clients": {
+      "FD001": {
+        "sources": [
+          "FD001"
+        ],
+        "fault_modes": [
+          "HPC degradation"
+        ],
+        "operating_conditions": [
+          0
+        ],
+        "train_engines": 80,
+        "val_engines": 20,
+        "test_engines": 100,
+        "train_windows": 14291,
+        "val_windows": 3440
+      },
+      "FD002": {
+        "sources": [
+          "FD002"
+        ],
+        "fault_modes": [
+          "HPC degradation"
+        ],
+        "operating_conditions": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "train_engines": 208,
+        "val_engines": 52,
+        "test_engines": 259,
+        "train_windows": 37482,
+        "val_windows": 8737
+      },
+      "FD003": {
+        "sources": [
+          "FD003"
+        ],
+        "fault_modes": [
+          "Fan degradation",
+          "HPC degradation"
+        ],
+        "operating_conditions": [
+          0
+        ],
+        "train_engines": 80,
+        "val_engines": 20,
+        "test_engines": 100,
+        "train_windows": 17626,
+        "val_windows": 4194
+      }
+    }
+  },
+  "study": "cmapss_ablation",
+  "variant": "no_condition_norm",
+  "dataset": "cmapss",
+  "overrides": {
+    "cmapss": {
+      "condition_norm": false
+    }
+  },
+  "device": "mps"
+}

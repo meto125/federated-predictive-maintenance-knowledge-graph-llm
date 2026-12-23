@@ -1,0 +1,237 @@
+{
+  "method": "local",
+  "seed": 0,
+  "train_config": {
+    "rounds": 30,
+    "local_epochs": 1,
+    "batch_size": 256,
+    "lr": 0.001,
+    "strategy": "fedavg",
+    "mu": 0.0,
+    "finetune_epochs": 0,
+    "client_fraction": 1.0,
+    "dp_noise_multiplier": 0.0,
+    "dp_clip": 0.0,
+    "dp_delta": 1e-05,
+    "secure_aggregation": false
+  },
+  "test": {
+    "overall": {
+      "rmse": 14.542147636413574,
+      "mae": 10.326051712036133,
+      "nasa_score": 2430.653830155724,
+      "n": 459
+    },
+    "by_client": {
+      "FD001": {
+        "rmse": 14.13609504699707,
+        "mae": 10.206585884094238,
+        "nasa_score": 360.07757552376506,
+        "n": 100
+      },
+      "FD002": {
+        "rmse": 14.582250595092773,
+        "mae": 10.412896156311035,
+        "nasa_score": 1266.2512106418858,
+        "n": 259
+      },
+      "FD003": {
+        "rmse": 14.835559844970703,
+        "mae": 10.220588684082031,
+        "nasa_score": 804.3250439900736,
+        "n": 100
+      }
+    },
+    "by_source": {
+      "FD001": {
+        "rmse": 14.13609504699707,
+        "mae": 10.206585884094238,
+        "nasa_score": 360.07757552376506,
+        "n": 100
+      },
+      "FD002": {
+        "rmse": 14.582250595092773,
+        "mae": 10.412896156311035,
+        "nasa_score": 1266.2512106418858,
+        "n": 259
+      },
+      "FD003": {
+        "rmse": 14.835559844970703,
+        "mae": 10.220588684082031,
+        "nasa_score": 804.3250439900736,
+        "n": 100
+      }
+    }
+  },
+  "held_out": {
+    "mean": {
+      "rmse": 23.75624656677246,
+      "mae": 17.37110773722331,
+      "nasa_score": 20775.63357966062,
+      "n": 248.0
+    },
+    "per_model": [
+      {
+        "rmse": 24.14577865600586,
+        "mae": 17.389305114746094,
+        "nasa_score": 12879.45265629515,
+        "n": 248
+      },
+      {
+        "rmse": 25.269664764404297,
+        "mae": 19.776626586914062,
+        "nasa_score": 5383.80520088953,
+        "n": 248
+      },
+      {
+        "rmse": 21.853296279907227,
+        "mae": 14.947391510009766,
+        "nasa_score": 44063.64288179718,
+        "n": 248
+      }
+    ],
+    "models": [
+      "FD001",
+      "FD002",
+      "FD003"
+    ]
+  },
+  "mia_auc": 0.588492438563327,
+  "n_params": 55873,
+  "seconds": 116.0,
+  "setup": {
+    "dataset": "cmapss",
+    "partition": "natural",
+    "n_clients": 3,
+    "alpha": null,
+    "heterogeneity_js": 1.0,
+    "sensors": [
+      "s2:T24",
+      "s3:T30",
+      "s4:T50",
+      "s7:P30",
+      "s8:Nf",
+      "s9:Nc",
+      "s11:Ps30",
+      "s12:phi",
+      "s13:NRf",
+      "s14:NRc",
+      "s15:BPR",
+      "s17:htBleed",
+      "s20:W31",
+      "s21:W32"
+    ],
+    "sensor_votes": {
+      "FD001": [
+        "s2",
+        "s3",
+        "s4",
+        "s7",
+        "s8",
+        "s9",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "s17",
+        "s20",
+        "s21"
+      ],
+      "FD002": [
+        "s2",
+        "s3",
+        "s4",
+        "s7",
+        "s8",
+        "s9",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "s17",
+        "s20",
+        "s21"
+      ],
+      "FD003": [
+        "s2",
+        "s3",
+        "s4",
+        "s7",
+        "s8",
+        "s9",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s17"
+      ]
+    },
+    "condition_norm": true,
+    "held_out": "FD004",
+    "clients": {
+      "FD001": {
+        "sources": [
+          "FD001"
+        ],
+        "fault_modes": [
+          "HPC degradation"
+        ],
+        "operating_conditions": [
+          0
+        ],
+        "train_engines": 80,
+        "val_engines": 20,
+        "test_engines": 100,
+        "train_windows": 13980,
+        "val_windows": 3751
+      },
+      "FD002": {
+        "sources": [
+          "FD002"
+        ],
+        "fault_modes": [
+          "HPC degradation"
+        ],
+        "operating_conditions": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "train_engines": 208,
+        "val_engines": 52,
+        "test_engines": 259,
+        "train_windows": 36768,
+        "val_windows": 9451
+      },
+      "FD003": {
+        "sources": [
+          "FD003"
+        ],
+        "fault_modes": [
+          "Fan degradation",
+          "HPC degradation"
+        ],
+        "operating_conditions": [
+          0
+        ],
+        "train_engines": 80,
+        "val_engines": 20,
+        "test_engines": 100,
+        "train_windows": 17688,
+        "val_windows": 4132
+      }
+    }
+  },
+  "study": "cmapss_main",
+  "variant": "default",
+  "dataset": "cmapss",
+  "overrides": {
+    "train": {}
+  },
+  "device": "mps"
+}

@@ -1,0 +1,139 @@
+{
+ "name": "azure-domain",
+ "entities": [
+  {
+   "id": "Component:comp1",
+   "type": "Component",
+   "label": "comp1"
+  },
+  {
+   "id": "FailureMode:comp1 failure",
+   "type": "FailureMode",
+   "label": "comp1 failure"
+  },
+  {
+   "id": "MaintenanceAction:Replace comp1",
+   "type": "MaintenanceAction",
+   "label": "Replace comp1"
+  },
+  {
+   "id": "Component:comp2",
+   "type": "Component",
+   "label": "comp2"
+  },
+  {
+   "id": "FailureMode:comp2 failure",
+   "type": "FailureMode",
+   "label": "comp2 failure"
+  },
+  {
+   "id": "MaintenanceAction:Replace comp2",
+   "type": "MaintenanceAction",
+   "label": "Replace comp2"
+  },
+  {
+   "id": "Component:comp3",
+   "type": "Component",
+   "label": "comp3"
+  },
+  {
+   "id": "FailureMode:comp3 failure",
+   "type": "FailureMode",
+   "label": "comp3 failure"
+  },
+  {
+   "id": "MaintenanceAction:Replace comp3",
+   "type": "MaintenanceAction",
+   "label": "Replace comp3"
+  },
+  {
+   "id": "Component:comp4",
+   "type": "Component",
+   "label": "comp4"
+  },
+  {
+   "id": "FailureMode:comp4 failure",
+   "type": "FailureMode",
+   "label": "comp4 failure"
+  },
+  {
+   "id": "MaintenanceAction:Replace comp4",
+   "type": "MaintenanceAction",
+   "label": "Replace comp4"
+  },
+  {
+   "id": "Sensor:volt",
+   "type": "Sensor",
+   "label": "volt",
+   "description": "hourly volt telemetry"
+  },
+  {
+   "id": "Sensor:rotate",
+   "type": "Sensor",
+   "label": "rotate",
+   "description": "hourly rotate telemetry"
+  },
+  {
+   "id": "Sensor:pressure",
+   "type": "Sensor",
+   "label": "pressure",
+   "description": "hourly pressure telemetry"
+  },
+  {
+   "id": "Sensor:vibration",
+   "type": "Sensor",
+   "label": "vibration",
+   "description": "hourly vibration telemetry"
+  }
+ ],
+ "facts": [
+  {
+   "subject": "FailureMode:comp1 failure",
+   "object": "Component:comp1",
+   "relation": "AFFECTS",
+   "source": "dataset schema (PdM_failures)"
+  },
+  {
+   "subject": "MaintenanceAction:Replace comp1",
+   "object": "Component:comp1",
+   "relation": "TARGETS",
+   "source": "dataset schema (PdM_maint)"
+  },
+  {
+   "subject": "FailureMode:comp2 failure",
+   "object": "Component:comp2",
+   "relation": "AFFECTS",
+   "source": "dataset schema (PdM_failures)"
+  },
+  {
+   "subject": "MaintenanceAction:Replace comp2",
+   "object": "Component:comp2",
+   "relation": "TARGETS",
+   "source": "dataset schema (PdM_maint)"
+  },
+  {
+   "subject": "FailureMode:comp3 failure",
+   "object": "Component:comp3",
+   "relation": "AFFECTS",
+   "source": "dataset schema (PdM_failures)"
+  },
+  {
+   "subject": "MaintenanceAction:Replace comp3",
+   "object": "Component:comp3",
+   "relation": "TARGETS",
+   "source": "dataset schema (PdM_maint)"
+  },
+  {
+   "subject": "FailureMode:comp4 failure",
+   "object": "Component:comp4",
+   "relation": "AFFECTS",
+   "source": "dataset schema (PdM_failures)"
+  },
+  {
+   "subject": "MaintenanceAction:Replace comp4",
+   "object": "Component:comp4",
+   "relation": "TARGETS",
+   "source": "dataset schema (PdM_maint)"
+  }
+ ]
+}

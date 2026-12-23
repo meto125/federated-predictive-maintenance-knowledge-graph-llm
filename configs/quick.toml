@@ -1,0 +1,11 @@
+# Smoke-test overrides: tiny data and 2 rounds, finishes in well under a minute on CPU.
+#   uv run fedkg --config configs/quick.toml train --dataset cmapss --method fedavg
+[train]
+rounds = 2
+finetune_epochs = 1
+
+[cmapss]
+max_engines = 15
+
+[azure]
+max_machines = 3

@@ -1,0 +1,1014 @@
+{
+ "name": "azure-local-model2",
+ "entities": [
+  {
+   "id": "MachineModel:model2",
+   "type": "MachineModel",
+   "label": "model2"
+  },
+  {
+   "id": "Component:comp1",
+   "type": "Component",
+   "label": "comp1"
+  },
+  {
+   "id": "Component:comp2",
+   "type": "Component",
+   "label": "comp2"
+  },
+  {
+   "id": "Component:comp3",
+   "type": "Component",
+   "label": "comp3"
+  },
+  {
+   "id": "Component:comp4",
+   "type": "Component",
+   "label": "comp4"
+  },
+  {
+   "id": "Sensor:volt",
+   "type": "Sensor",
+   "label": "volt",
+   "description": "hourly volt telemetry"
+  },
+  {
+   "id": "Sensor:rotate",
+   "type": "Sensor",
+   "label": "rotate",
+   "description": "hourly rotate telemetry"
+  },
+  {
+   "id": "Sensor:pressure",
+   "type": "Sensor",
+   "label": "pressure",
+   "description": "hourly pressure telemetry"
+  },
+  {
+   "id": "Sensor:vibration",
+   "type": "Sensor",
+   "label": "vibration",
+   "description": "hourly vibration telemetry"
+  },
+  {
+   "id": "Machine:machine11",
+   "type": "Machine",
+   "label": "machine 11"
+  },
+  {
+   "id": "FailureMode:comp2 failure",
+   "type": "FailureMode",
+   "label": "comp2 failure"
+  },
+  {
+   "id": "FailureMode:comp3 failure",
+   "type": "FailureMode",
+   "label": "comp3 failure"
+  },
+  {
+   "id": "Machine:machine20",
+   "type": "Machine",
+   "label": "machine 20"
+  },
+  {
+   "id": "FailureMode:comp4 failure",
+   "type": "FailureMode",
+   "label": "comp4 failure"
+  },
+  {
+   "id": "FailureMode:comp1 failure",
+   "type": "FailureMode",
+   "label": "comp1 failure"
+  },
+  {
+   "id": "Machine:machine21",
+   "type": "Machine",
+   "label": "machine 21"
+  },
+  {
+   "id": "Machine:machine40",
+   "type": "Machine",
+   "label": "machine 40"
+  },
+  {
+   "id": "Machine:machine47",
+   "type": "Machine",
+   "label": "machine 47"
+  },
+  {
+   "id": "Machine:machine54",
+   "type": "Machine",
+   "label": "machine 54"
+  },
+  {
+   "id": "Machine:machine69",
+   "type": "Machine",
+   "label": "machine 69"
+  },
+  {
+   "id": "Machine:machine71",
+   "type": "Machine",
+   "label": "machine 71"
+  },
+  {
+   "id": "Machine:machine73",
+   "type": "Machine",
+   "label": "machine 73"
+  },
+  {
+   "id": "Machine:machine76",
+   "type": "Machine",
+   "label": "machine 76"
+  },
+  {
+   "id": "Machine:machine87",
+   "type": "Machine",
+   "label": "machine 87"
+  },
+  {
+   "id": "Machine:machine90",
+   "type": "Machine",
+   "label": "machine 90"
+  },
+  {
+   "id": "Machine:machine94",
+   "type": "Machine",
+   "label": "machine 94"
+  },
+  {
+   "id": "Machine:machine95",
+   "type": "Machine",
+   "label": "machine 95"
+  },
+  {
+   "id": "Machine:machine96",
+   "type": "Machine",
+   "label": "machine 96"
+  },
+  {
+   "id": "Machine:machine97",
+   "type": "Machine",
+   "label": "machine 97"
+  },
+  {
+   "id": "Machine:machine98",
+   "type": "Machine",
+   "label": "machine 98"
+  },
+  {
+   "id": "MaintenanceAction:Replace comp1",
+   "type": "MaintenanceAction",
+   "label": "Replace comp1"
+  },
+  {
+   "id": "MaintenanceAction:Replace comp2",
+   "type": "MaintenanceAction",
+   "label": "Replace comp2"
+  },
+  {
+   "id": "MaintenanceAction:Replace comp3",
+   "type": "MaintenanceAction",
+   "label": "Replace comp3"
+  },
+  {
+   "id": "MaintenanceAction:Replace comp4",
+   "type": "MaintenanceAction",
+   "label": "Replace comp4"
+  },
+  {
+   "id": "ErrorCode:error1",
+   "type": "ErrorCode",
+   "label": "error1"
+  },
+  {
+   "id": "ErrorCode:error2",
+   "type": "ErrorCode",
+   "label": "error2"
+  },
+  {
+   "id": "ErrorCode:error3",
+   "type": "ErrorCode",
+   "label": "error3"
+  },
+  {
+   "id": "ErrorCode:error4",
+   "type": "ErrorCode",
+   "label": "error4"
+  },
+  {
+   "id": "ErrorCode:error5",
+   "type": "ErrorCode",
+   "label": "error5"
+  }
+ ],
+ "facts": [
+  {
+   "subject": "MachineModel:model2",
+   "object": "Component:comp1",
+   "relation": "HAS_COMPONENT",
+   "source": "dataset schema"
+  },
+  {
+   "subject": "MachineModel:model2",
+   "object": "Component:comp2",
+   "relation": "HAS_COMPONENT",
+   "source": "dataset schema"
+  },
+  {
+   "subject": "MachineModel:model2",
+   "object": "Component:comp3",
+   "relation": "HAS_COMPONENT",
+   "source": "dataset schema"
+  },
+  {
+   "subject": "MachineModel:model2",
+   "object": "Component:comp4",
+   "relation": "HAS_COMPONENT",
+   "source": "dataset schema"
+  },
+  {
+   "subject": "MachineModel:model2",
+   "object": "Sensor:volt",
+   "relation": "HAS_SENSOR",
+   "source": "dataset schema"
+  },
+  {
+   "subject": "MachineModel:model2",
+   "object": "Sensor:rotate",
+   "relation": "HAS_SENSOR",
+   "source": "dataset schema"
+  },
+  {
+   "subject": "MachineModel:model2",
+   "object": "Sensor:pressure",
+   "relation": "HAS_SENSOR",
+   "source": "dataset schema"
+  },
+  {
+   "subject": "MachineModel:model2",
+   "object": "Sensor:vibration",
+   "relation": "HAS_SENSOR",
+   "source": "dataset schema"
+  },
+  {
+   "subject": "Machine:machine11",
+   "object": "MachineModel:model2",
+   "relation": "INSTANCE_OF",
+   "source": "PdM_machines"
+  },
+  {
+   "subject": "Machine:machine11",
+   "object": "FailureMode:comp2 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 2,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine11",
+   "object": "FailureMode:comp3 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 2,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "FailureMode:comp2 failure",
+   "object": "Component:comp2",
+   "relation": "AFFECTS",
+   "source": "dataset schema"
+  },
+  {
+   "subject": "FailureMode:comp2 failure",
+   "object": "MaintenanceAction:Replace comp2",
+   "relation": "MITIGATED_BY",
+   "source": "PdM_maint, model2 records before 2015-09-01",
+   "share": 0.964,
+   "n_failures": 28
+  },
+  {
+   "subject": "FailureMode:comp2 failure",
+   "object": "Sensor:rotate",
+   "relation": "HAS_SYMPTOM",
+   "source": "telemetry mining, model2 records before 2015-09-01",
+   "direction": "falling",
+   "strength": 4.226,
+   "evidence": "24 h mean -4.23 std vs normal, 216 pre-failure samples"
+  },
+  {
+   "subject": "FailureMode:comp2 failure",
+   "object": "Sensor:vibration",
+   "relation": "HAS_SYMPTOM",
+   "source": "telemetry mining, model2 records before 2015-09-01",
+   "direction": "rising",
+   "strength": 0.485,
+   "evidence": "24 h mean +0.48 std vs normal, 216 pre-failure samples"
+  },
+  {
+   "subject": "FailureMode:comp3 failure",
+   "object": "Component:comp3",
+   "relation": "AFFECTS",
+   "source": "dataset schema"
+  },
+  {
+   "subject": "FailureMode:comp3 failure",
+   "object": "MaintenanceAction:Replace comp3",
+   "relation": "MITIGATED_BY",
+   "source": "PdM_maint, model2 records before 2015-09-01",
+   "share": 1.0,
+   "n_failures": 43
+  },
+  {
+   "subject": "FailureMode:comp3 failure",
+   "object": "Sensor:pressure",
+   "relation": "HAS_SYMPTOM",
+   "source": "telemetry mining, model2 records before 2015-09-01",
+   "direction": "rising",
+   "strength": 4.614,
+   "evidence": "24 h mean +4.61 std vs normal, 336 pre-failure samples"
+  },
+  {
+   "subject": "Machine:machine20",
+   "object": "MachineModel:model2",
+   "relation": "INSTANCE_OF",
+   "source": "PdM_machines"
+  },
+  {
+   "subject": "Machine:machine20",
+   "object": "FailureMode:comp4 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 3,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine20",
+   "object": "FailureMode:comp2 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 2,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine20",
+   "object": "FailureMode:comp3 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 2,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine20",
+   "object": "FailureMode:comp1 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 1,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "FailureMode:comp4 failure",
+   "object": "Component:comp4",
+   "relation": "AFFECTS",
+   "source": "dataset schema"
+  },
+  {
+   "subject": "FailureMode:comp4 failure",
+   "object": "MaintenanceAction:Replace comp4",
+   "relation": "MITIGATED_BY",
+   "source": "PdM_maint, model2 records before 2015-09-01",
+   "share": 0.958,
+   "n_failures": 24
+  },
+  {
+   "subject": "FailureMode:comp4 failure",
+   "object": "Sensor:rotate",
+   "relation": "HAS_SYMPTOM",
+   "source": "telemetry mining, model2 records before 2015-09-01",
+   "direction": "falling",
+   "strength": 0.442,
+   "evidence": "24 h mean -0.44 std vs normal, 184 pre-failure samples"
+  },
+  {
+   "subject": "FailureMode:comp4 failure",
+   "object": "Sensor:pressure",
+   "relation": "HAS_SYMPTOM",
+   "source": "telemetry mining, model2 records before 2015-09-01",
+   "direction": "rising",
+   "strength": 0.418,
+   "evidence": "24 h mean +0.42 std vs normal, 184 pre-failure samples"
+  },
+  {
+   "subject": "FailureMode:comp4 failure",
+   "object": "Sensor:vibration",
+   "relation": "HAS_SYMPTOM",
+   "source": "telemetry mining, model2 records before 2015-09-01",
+   "direction": "rising",
+   "strength": 4.938,
+   "evidence": "24 h mean +4.94 std vs normal, 184 pre-failure samples"
+  },
+  {
+   "subject": "FailureMode:comp1 failure",
+   "object": "Component:comp1",
+   "relation": "AFFECTS",
+   "source": "dataset schema"
+  },
+  {
+   "subject": "FailureMode:comp1 failure",
+   "object": "MaintenanceAction:Replace comp1",
+   "relation": "MITIGATED_BY",
+   "source": "PdM_maint, model2 records before 2015-09-01",
+   "share": 0.958,
+   "n_failures": 24
+  },
+  {
+   "subject": "FailureMode:comp1 failure",
+   "object": "Sensor:volt",
+   "relation": "HAS_SYMPTOM",
+   "source": "telemetry mining, model2 records before 2015-09-01",
+   "direction": "rising",
+   "strength": 4.066,
+   "evidence": "24 h mean +4.07 std vs normal, 184 pre-failure samples"
+  },
+  {
+   "subject": "FailureMode:comp1 failure",
+   "object": "Sensor:rotate",
+   "relation": "HAS_SYMPTOM",
+   "source": "telemetry mining, model2 records before 2015-09-01",
+   "direction": "rising",
+   "strength": 0.274,
+   "evidence": "24 h mean +0.27 std vs normal, 184 pre-failure samples"
+  },
+  {
+   "subject": "Machine:machine21",
+   "object": "MachineModel:model2",
+   "relation": "INSTANCE_OF",
+   "source": "PdM_machines"
+  },
+  {
+   "subject": "Machine:machine21",
+   "object": "FailureMode:comp4 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 2,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine21",
+   "object": "FailureMode:comp3 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 1,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine21",
+   "object": "FailureMode:comp1 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 1,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine21",
+   "object": "FailureMode:comp2 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 1,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine40",
+   "object": "MachineModel:model2",
+   "relation": "INSTANCE_OF",
+   "source": "PdM_machines"
+  },
+  {
+   "subject": "Machine:machine40",
+   "object": "FailureMode:comp1 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 3,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine40",
+   "object": "FailureMode:comp3 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 2,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine40",
+   "object": "FailureMode:comp2 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 2,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine47",
+   "object": "MachineModel:model2",
+   "relation": "INSTANCE_OF",
+   "source": "PdM_machines"
+  },
+  {
+   "subject": "Machine:machine47",
+   "object": "FailureMode:comp3 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 2,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine47",
+   "object": "FailureMode:comp1 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 2,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine47",
+   "object": "FailureMode:comp2 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 2,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine54",
+   "object": "MachineModel:model2",
+   "relation": "INSTANCE_OF",
+   "source": "PdM_machines"
+  },
+  {
+   "subject": "Machine:machine54",
+   "object": "FailureMode:comp3 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 3,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine54",
+   "object": "FailureMode:comp2 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 1,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine69",
+   "object": "MachineModel:model2",
+   "relation": "INSTANCE_OF",
+   "source": "PdM_machines"
+  },
+  {
+   "subject": "Machine:machine69",
+   "object": "FailureMode:comp2 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 3,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine69",
+   "object": "FailureMode:comp3 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 2,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine69",
+   "object": "FailureMode:comp4 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 2,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine71",
+   "object": "MachineModel:model2",
+   "relation": "INSTANCE_OF",
+   "source": "PdM_machines"
+  },
+  {
+   "subject": "Machine:machine71",
+   "object": "FailureMode:comp2 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 3,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine71",
+   "object": "FailureMode:comp3 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 3,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine71",
+   "object": "FailureMode:comp4 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 3,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine71",
+   "object": "FailureMode:comp1 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 2,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine73",
+   "object": "MachineModel:model2",
+   "relation": "INSTANCE_OF",
+   "source": "PdM_machines"
+  },
+  {
+   "subject": "Machine:machine73",
+   "object": "FailureMode:comp3 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 3,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine73",
+   "object": "FailureMode:comp1 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 3,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine73",
+   "object": "FailureMode:comp4 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 2,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine73",
+   "object": "FailureMode:comp2 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 1,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine76",
+   "object": "MachineModel:model2",
+   "relation": "INSTANCE_OF",
+   "source": "PdM_machines"
+  },
+  {
+   "subject": "Machine:machine76",
+   "object": "FailureMode:comp3 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 3,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine76",
+   "object": "FailureMode:comp1 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 2,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine76",
+   "object": "FailureMode:comp2 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 2,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine87",
+   "object": "MachineModel:model2",
+   "relation": "INSTANCE_OF",
+   "source": "PdM_machines"
+  },
+  {
+   "subject": "Machine:machine87",
+   "object": "FailureMode:comp1 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 3,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine87",
+   "object": "FailureMode:comp3 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 3,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine87",
+   "object": "FailureMode:comp2 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 1,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine90",
+   "object": "MachineModel:model2",
+   "relation": "INSTANCE_OF",
+   "source": "PdM_machines"
+  },
+  {
+   "subject": "Machine:machine90",
+   "object": "FailureMode:comp2 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 3,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine90",
+   "object": "FailureMode:comp3 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 3,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine90",
+   "object": "FailureMode:comp1 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 2,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine94",
+   "object": "MachineModel:model2",
+   "relation": "INSTANCE_OF",
+   "source": "PdM_machines"
+  },
+  {
+   "subject": "Machine:machine94",
+   "object": "FailureMode:comp4 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 4,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine94",
+   "object": "FailureMode:comp3 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 2,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine94",
+   "object": "FailureMode:comp2 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 1,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine95",
+   "object": "MachineModel:model2",
+   "relation": "INSTANCE_OF",
+   "source": "PdM_machines"
+  },
+  {
+   "subject": "Machine:machine95",
+   "object": "FailureMode:comp4 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 2,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine95",
+   "object": "FailureMode:comp3 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 2,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine95",
+   "object": "FailureMode:comp2 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 1,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine95",
+   "object": "FailureMode:comp1 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 1,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine96",
+   "object": "MachineModel:model2",
+   "relation": "INSTANCE_OF",
+   "source": "PdM_machines"
+  },
+  {
+   "subject": "Machine:machine96",
+   "object": "FailureMode:comp3 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 4,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine97",
+   "object": "MachineModel:model2",
+   "relation": "INSTANCE_OF",
+   "source": "PdM_machines"
+  },
+  {
+   "subject": "Machine:machine97",
+   "object": "FailureMode:comp4 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 3,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine97",
+   "object": "FailureMode:comp3 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 2,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine98",
+   "object": "MachineModel:model2",
+   "relation": "INSTANCE_OF",
+   "source": "PdM_machines"
+  },
+  {
+   "subject": "Machine:machine98",
+   "object": "FailureMode:comp3 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 4,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine98",
+   "object": "FailureMode:comp1 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 4,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine98",
+   "object": "FailureMode:comp4 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 3,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "Machine:machine98",
+   "object": "FailureMode:comp2 failure",
+   "relation": "EXPERIENCED",
+   "source": "PdM_failures, model2 records before 2015-09-01",
+   "count": 3,
+   "period": "before 2015-09-01"
+  },
+  {
+   "subject": "MaintenanceAction:Replace comp1",
+   "object": "Component:comp1",
+   "relation": "TARGETS",
+   "source": "dataset schema"
+  },
+  {
+   "subject": "MaintenanceAction:Replace comp2",
+   "object": "Component:comp2",
+   "relation": "TARGETS",
+   "source": "dataset schema"
+  },
+  {
+   "subject": "MaintenanceAction:Replace comp3",
+   "object": "Component:comp3",
+   "relation": "TARGETS",
+   "source": "dataset schema"
+  },
+  {
+   "subject": "MaintenanceAction:Replace comp4",
+   "object": "Component:comp4",
+   "relation": "TARGETS",
+   "source": "dataset schema"
+  },
+  {
+   "subject": "ErrorCode:error1",
+   "object": "FailureMode:comp1 failure",
+   "relation": "PRECEDES",
+   "source": "PdM_errors x PdM_failures, model2 records before 2015-09-01",
+   "support": 24,
+   "confidence": 1.0,
+   "lift": 33.45
+  },
+  {
+   "subject": "ErrorCode:error2",
+   "object": "FailureMode:comp2 failure",
+   "relation": "PRECEDES",
+   "source": "PdM_errors x PdM_failures, model2 records before 2015-09-01",
+   "support": 27,
+   "confidence": 0.964,
+   "lift": 37.38
+  },
+  {
+   "subject": "ErrorCode:error2",
+   "object": "FailureMode:comp4 failure",
+   "relation": "PRECEDES",
+   "source": "PdM_errors x PdM_failures, model2 records before 2015-09-01",
+   "support": 3,
+   "confidence": 0.125,
+   "lift": 4.85
+  },
+  {
+   "subject": "ErrorCode:error3",
+   "object": "FailureMode:comp2 failure",
+   "relation": "PRECEDES",
+   "source": "PdM_errors x PdM_failures, model2 records before 2015-09-01",
+   "support": 27,
+   "confidence": 0.964,
+   "lift": 46.51
+  },
+  {
+   "subject": "ErrorCode:error3",
+   "object": "FailureMode:comp4 failure",
+   "relation": "PRECEDES",
+   "source": "PdM_errors x PdM_failures, model2 records before 2015-09-01",
+   "support": 3,
+   "confidence": 0.125,
+   "lift": 6.03
+  },
+  {
+   "subject": "ErrorCode:error4",
+   "object": "FailureMode:comp2 failure",
+   "relation": "PRECEDES",
+   "source": "PdM_errors x PdM_failures, model2 records before 2015-09-01",
+   "support": 3,
+   "confidence": 0.107,
+   "lift": 3.83
+  },
+  {
+   "subject": "ErrorCode:error4",
+   "object": "FailureMode:comp3 failure",
+   "relation": "PRECEDES",
+   "source": "PdM_errors x PdM_failures, model2 records before 2015-09-01",
+   "support": 43,
+   "confidence": 1.0,
+   "lift": 35.76
+  },
+  {
+   "subject": "ErrorCode:error4",
+   "object": "FailureMode:comp4 failure",
+   "relation": "PRECEDES",
+   "source": "PdM_errors x PdM_failures, model2 records before 2015-09-01",
+   "support": 5,
+   "confidence": 0.208,
+   "lift": 7.45
+  },
+  {
+   "subject": "ErrorCode:error5",
+   "object": "FailureMode:comp3 failure",
+   "relation": "PRECEDES",
+   "source": "PdM_errors x PdM_failures, model2 records before 2015-09-01",
+   "support": 3,
+   "confidence": 0.07,
+   "lift": 7.23
+  },
+  {
+   "subject": "ErrorCode:error5",
+   "object": "FailureMode:comp4 failure",
+   "relation": "PRECEDES",
+   "source": "PdM_errors x PdM_failures, model2 records before 2015-09-01",
+   "support": 23,
+   "confidence": 0.958,
+   "lift": 99.38
+  }
+ ]
+}

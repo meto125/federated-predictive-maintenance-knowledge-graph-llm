@@ -1,0 +1,94 @@
+{
+  "FD001": {
+    "entities": {
+      "MachineModel": 1,
+      "Component": 6,
+      "OperatingCondition": 6,
+      "Sensor": 14,
+      "FailureMode": 2,
+      "MaintenanceAction": 5
+    },
+    "facts": {
+      "HAS_COMPONENT": 6,
+      "OPERATES_IN": 6,
+      "HAS_SENSOR": 14,
+      "EXPERIENCED": 1,
+      "MONITORS": 16,
+      "AFFECTS": 2,
+      "MITIGATED_BY": 5,
+      "HAS_SYMPTOM": 14,
+      "TARGETS": 5
+    },
+    "n_entities": 34,
+    "n_facts": 69
+  },
+  "FD002": {
+    "entities": {
+      "MachineModel": 1,
+      "Component": 6,
+      "OperatingCondition": 6,
+      "Sensor": 14,
+      "FailureMode": 2,
+      "MaintenanceAction": 5
+    },
+    "facts": {
+      "HAS_COMPONENT": 6,
+      "OPERATES_IN": 6,
+      "HAS_SENSOR": 14,
+      "EXPERIENCED": 1,
+      "MONITORS": 16,
+      "AFFECTS": 2,
+      "MITIGATED_BY": 5,
+      "HAS_SYMPTOM": 14,
+      "TARGETS": 5
+    },
+    "n_entities": 34,
+    "n_facts": 69
+  },
+  "FD003": {
+    "entities": {
+      "MachineModel": 1,
+      "Component": 6,
+      "OperatingCondition": 6,
+      "Sensor": 14,
+      "FailureMode": 2,
+      "MaintenanceAction": 5
+    },
+    "facts": {
+      "HAS_COMPONENT": 6,
+      "OPERATES_IN": 6,
+      "HAS_SENSOR": 14,
+      "EXPERIENCED": 2,
+      "MONITORS": 16,
+      "AFFECTS": 2,
+      "MITIGATED_BY": 5,
+      "HAS_SYMPTOM": 22,
+      "TARGETS": 5
+    },
+    "n_entities": 34,
+    "n_facts": 78
+  },
+  "FD004": {
+    "entities": {
+      "MachineModel": 1,
+      "Component": 6,
+      "OperatingCondition": 6,
+      "Sensor": 14,
+      "FailureMode": 2,
+      "MaintenanceAction": 5
+    },
+    "facts": {
+      "HAS_COMPONENT": 6,
+      "OPERATES_IN": 6,
+      "HAS_SENSOR": 14,
+      "EXPERIENCED": 2,
+      "MONITORS": 16,
+      "AFFECTS": 2,
+      "MITIGATED_BY": 5,
+      "HAS_SYMPTOM": 22,
+      "TARGETS": 5
+    },
+    "n_entities": 34,
+    "n_facts": 78
+  }
+}

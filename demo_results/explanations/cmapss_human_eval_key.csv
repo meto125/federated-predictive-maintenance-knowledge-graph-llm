@@ -1,0 +1,10 @@
+item,sample_id,condition
+1,cmapss-FD003-engine3,no_kg
+2,cmapss-FD003-engine3,kg
+3,cmapss-FD004-engine1,kg
+4,cmapss-FD003-engine8,no_kg
+5,cmapss-FD003-engine3,template
+6,cmapss-FD003-engine8,kg
+7,cmapss-FD004-engine1,template
+8,cmapss-FD004-engine1,no_kg
+9,cmapss-FD003-engine8,template

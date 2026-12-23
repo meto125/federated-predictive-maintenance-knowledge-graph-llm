@@ -1,0 +1,214 @@
+{
+  "method": "local",
+  "seed": 3,
+  "train_config": {
+    "rounds": 30,
+    "local_epochs": 1,
+    "batch_size": 256,
+    "lr": 0.001,
+    "strategy": "fedavg",
+    "mu": 0.0,
+    "finetune_epochs": 0,
+    "client_fraction": 1.0,
+    "dp_noise_multiplier": 0.0,
+    "dp_clip": 0.0,
+    "dp_delta": 1e-05,
+    "secure_aggregation": false
+  },
+  "test": {
+    "overall": {
+      "pr_auc": 0.9895338074638325,
+      "roc_auc": 0.9998272226161941,
+      "f1": 0.9602272727272727,
+      "macro_component_pr_auc": 0.9916199943406836,
+      "positive_rate": 0.017411259934306145,
+      "threshold": 0.9467902291251953,
+      "n": 40089
+    },
+    "by_client": {
+      "model1": {
+        "pr_auc": 0.9972920145786297,
+        "roc_auc": 0.9999209846866097,
+        "f1": 0.9593147751605996,
+        "macro_component_pr_auc": 0.9985096396988853,
+        "positive_rate": 0.03105590119957924,
+        "threshold": 0.9914804697036743,
+        "n": 7728
+      },
+      "model3": {
+        "pr_auc": 0.9990809146085162,
+        "roc_auc": 0.9999869264760393,
+        "f1": 0.9769392033542977,
+        "macro_component_pr_auc": 0.9994848221912113,
+        "positive_rate": 0.01384205836802721,
+        "threshold": 0.925554096698761,
+        "n": 16905
+      },
+      "model4": {
+        "pr_auc": 0.9870464931444367,
+        "roc_auc": 0.9998163816307774,
+        "f1": 0.9439655172413793,
+        "macro_component_pr_auc": 0.9772809288409482,
+        "positive_rate": 0.014492753893136978,
+        "threshold": 0.9476721286773682,
+        "n": 15456
+      }
+    }
+  },
+  "held_out": {
+    "mean": {
+      "pr_auc": 0.7867161622327288,
+      "roc_auc": 0.9146186359759126,
+      "f1": 0.8184982366769625,
+      "macro_component_pr_auc": 0.8159018628889947,
+      "positive_rate": 0.023870417848229408,
+      "threshold": 0.9549022316932678,
+      "n": 8211.0
+    },
+    "per_model": [
+      {
+        "pr_auc": 0.9923328722677311,
+        "roc_auc": 0.999794390619629,
+        "f1": 0.9329758713136729,
+        "macro_component_pr_auc": 0.9715700829014717,
+        "positive_rate": 0.023870417848229408,
+        "threshold": 0.9914804697036743,
+        "n": 8211
+      },
+      {
+        "pr_auc": 0.6983746485254219,
+        "roc_auc": 0.8902096833742855,
+        "f1": 0.7678018575851393,
+        "macro_component_pr_auc": 0.7369530033678419,
+        "positive_rate": 0.023870417848229408,
+        "threshold": 0.925554096698761,
+        "n": 8211
+      },
+      {
+        "pr_auc": 0.6694409659050331,
+        "roc_auc": 0.8538518339338231,
+        "f1": 0.7547169811320755,
+        "macro_component_pr_auc": 0.7391825023976707,
+        "positive_rate": 0.023870417848229408,
+        "threshold": 0.9476721286773682,
+        "n": 8211
+      }
+    ],
+    "models": [
+      "model1",
+      "model3",
+      "model4"
+    ]
+  },
+  "n_params": 6148,
+  "seconds": 296.7,
+  "setup": {
+    "dataset": "azure",
+    "n_clients": 3,
+    "held_out": "model2",
+    "features": [
+      "volt_mean_3h",
+      "volt_std_3h",
+      "rotate_mean_3h",
+      "rotate_std_3h",
+      "pressure_mean_3h",
+      "pressure_std_3h",
+      "vibration_mean_3h",
+      "vibration_std_3h",
+      "volt_mean_24h",
+      "volt_std_24h",
+      "rotate_mean_24h",
+      "rotate_std_24h",
+      "pressure_mean_24h",
+      "pressure_std_24h",
+      "vibration_mean_24h",
+      "vibration_std_24h",
+      "error1_count_24h",
+      "error2_count_24h",
+      "error3_count_24h",
+      "error4_count_24h",
+      "error5_count_24h",
+      "comp1_days_since_replacement",
+      "comp2_days_since_replacement",
+      "comp3_days_since_replacement",
+      "comp4_days_since_replacement",
+      "age"
+    ],
+    "components": [
+      "comp1",
+      "comp2",
+      "comp3",
+      "comp4"
+    ],
+    "horizon_hours": 24,
+    "clients": {
+      "model1": {
+        "machines": 16,
+        "samples": {
+          "train": 30816,
+          "val": 7680,
+          "test": 7728
+        },
+        "positive_rate_train": 0.028751298785209656,
+        "failure_windows_by_component": {
+          "comp1": 168,
+          "comp2": 208,
+          "comp3": 358,
+          "comp4": 208
+        }
+      },
+      "model3": {
+        "machines": 35,
+        "samples": {
+          "train": 67410,
+          "val": 16800,
+          "test": 16905
+        },
+        "positive_rate_train": 0.01697077602148056,
+        "failure_windows_by_component": {
+          "comp1": 368,
+          "comp2": 472,
+          "comp3": 0,
+          "comp4": 360
+        }
+      },
+      "model4": {
+        "machines": 32,
+        "samples": {
+          "train": 61632,
+          "val": 15360,
+          "test": 15456
+        },
+        "positive_rate_train": 0.014375649392604828,
+        "failure_windows_by_component": {
+          "comp1": 320,
+          "comp2": 422,
+          "comp3": 0,
+          "comp4": 200
+        }
+      },
+      "model2": {
+        "machines": 17,
+        "samples": {
+          "train": 32742,
+          "val": 8160,
+          "test": 8211
+        },
+        "positive_rate_train": 0.026327041909098625,
+        "failure_windows_by_component": {
+          "comp1": 184,
+          "comp2": 216,
+          "comp3": 334,
+          "comp4": 184
+        }
+      }
+    }
+  },
+  "study": "azure_main",
+  "variant": "default",
+  "dataset": "azure",
+  "overrides": {
+    "train": {}
+  },
+  "device": "mps"
+}

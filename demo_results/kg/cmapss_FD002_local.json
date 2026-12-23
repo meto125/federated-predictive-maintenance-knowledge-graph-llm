@@ -1,0 +1,249 @@
+{
+ "name": "cmapss-local-FD002",
+ "entities": [
+  {
+   "id": "MachineModel:Turbofan (C-MAPSS)",
+   "type": "MachineModel",
+   "label": "Turbofan (C-MAPSS)"
+  },
+  {
+   "id": "FailureMode:HPC degradation",
+   "type": "FailureMode",
+   "label": "HPC degradation"
+  },
+  {
+   "id": "Sensor:T24",
+   "type": "Sensor",
+   "label": "T24",
+   "description": "total temperature at LPC outlet",
+   "column": "s2"
+  },
+  {
+   "id": "Sensor:T30",
+   "type": "Sensor",
+   "label": "T30",
+   "description": "total temperature at HPC outlet",
+   "column": "s3"
+  },
+  {
+   "id": "Sensor:T50",
+   "type": "Sensor",
+   "label": "T50",
+   "description": "total temperature at LPT outlet",
+   "column": "s4"
+  },
+  {
+   "id": "Sensor:P30",
+   "type": "Sensor",
+   "label": "P30",
+   "description": "total pressure at HPC outlet",
+   "column": "s7"
+  },
+  {
+   "id": "Sensor:Nf",
+   "type": "Sensor",
+   "label": "Nf",
+   "description": "physical fan speed",
+   "column": "s8"
+  },
+  {
+   "id": "Sensor:Nc",
+   "type": "Sensor",
+   "label": "Nc",
+   "description": "physical core speed",
+   "column": "s9"
+  },
+  {
+   "id": "Sensor:Ps30",
+   "type": "Sensor",
+   "label": "Ps30",
+   "description": "static pressure at HPC outlet",
+   "column": "s11"
+  },
+  {
+   "id": "Sensor:phi",
+   "type": "Sensor",
+   "label": "phi",
+   "description": "ratio of fuel flow to Ps30",
+   "column": "s12"
+  },
+  {
+   "id": "Sensor:NRf",
+   "type": "Sensor",
+   "label": "NRf",
+   "description": "corrected fan speed",
+   "column": "s13"
+  },
+  {
+   "id": "Sensor:NRc",
+   "type": "Sensor",
+   "label": "NRc",
+   "description": "corrected core speed",
+   "column": "s14"
+  },
+  {
+   "id": "Sensor:BPR",
+   "type": "Sensor",
+   "label": "BPR",
+   "description": "bypass ratio",
+   "column": "s15"
+  },
+  {
+   "id": "Sensor:htBleed",
+   "type": "Sensor",
+   "label": "htBleed",
+   "description": "bleed enthalpy",
+   "column": "s17"
+  },
+  {
+   "id": "Sensor:W31",
+   "type": "Sensor",
+   "label": "W31",
+   "description": "HPT coolant bleed",
+   "column": "s20"
+  },
+  {
+   "id": "Sensor:W32",
+   "type": "Sensor",
+   "label": "W32",
+   "description": "LPT coolant bleed",
+   "column": "s21"
+  }
+ ],
+ "facts": [
+  {
+   "subject": "MachineModel:Turbofan (C-MAPSS)",
+   "object": "FailureMode:HPC degradation",
+   "relation": "EXPERIENCED",
+   "source": "run-to-failure records, factory FD002",
+   "count": 260,
+   "period": "in the factory's run-to-failure history"
+  },
+  {
+   "subject": "FailureMode:HPC degradation",
+   "object": "Sensor:T24",
+   "relation": "HAS_SYMPTOM",
+   "source": "local data mining, factory FD002",
+   "direction": "rising",
+   "strength": 0.63,
+   "evidence": "corr -0.63 with RUL over 260 engines in FD002"
+  },
+  {
+   "subject": "FailureMode:HPC degradation",
+   "object": "Sensor:T30",
+   "relation": "HAS_SYMPTOM",
+   "source": "local data mining, factory FD002",
+   "direction": "rising",
+   "strength": 0.618,
+   "evidence": "corr -0.62 with RUL over 260 engines in FD002"
+  },
+  {
+   "subject": "FailureMode:HPC degradation",
+   "object": "Sensor:T50",
+   "relation": "HAS_SYMPTOM",
+   "source": "local data mining, factory FD002",
+   "direction": "rising",
+   "strength": 0.738,
+   "evidence": "corr -0.74 with RUL over 260 engines in FD002"
+  },
+  {
+   "subject": "FailureMode:HPC degradation",
+   "object": "Sensor:P30",
+   "relation": "HAS_SYMPTOM",
+   "source": "local data mining, factory FD002",
+   "direction": "falling",
+   "strength": 0.51,
+   "evidence": "corr +0.51 with RUL over 260 engines in FD002"
+  },
+  {
+   "subject": "FailureMode:HPC degradation",
+   "object": "Sensor:Nf",
+   "relation": "HAS_SYMPTOM",
+   "source": "local data mining, factory FD002",
+   "direction": "rising",
+   "strength": 0.475,
+   "evidence": "corr -0.48 with RUL over 260 engines in FD002"
+  },
+  {
+   "subject": "FailureMode:HPC degradation",
+   "object": "Sensor:Nc",
+   "relation": "HAS_SYMPTOM",
+   "source": "local data mining, factory FD002",
+   "direction": "rising",
+   "strength": 0.422,
+   "evidence": "corr -0.42 with RUL over 260 engines in FD002"
+  },
+  {
+   "subject": "FailureMode:HPC degradation",
+   "object": "Sensor:Ps30",
+   "relation": "HAS_SYMPTOM",
+   "source": "local data mining, factory FD002",
+   "direction": "rising",
+   "strength": 0.771,
+   "evidence": "corr -0.77 with RUL over 260 engines in FD002"
+  },
+  {
+   "subject": "FailureMode:HPC degradation",
+   "object": "Sensor:phi",
+   "relation": "HAS_SYMPTOM",
+   "source": "local data mining, factory FD002",
+   "direction": "falling",
+   "strength": 0.535,
+   "evidence": "corr +0.53 with RUL over 260 engines in FD002"
+  },
+  {
+   "subject": "FailureMode:HPC degradation",
+   "object": "Sensor:NRf",
+   "relation": "HAS_SYMPTOM",
+   "source": "local data mining, factory FD002",
+   "direction": "rising",
+   "strength": 0.476,
+   "evidence": "corr -0.48 with RUL over 260 engines in FD002"
+  },
+  {
+   "subject": "FailureMode:HPC degradation",
+   "object": "Sensor:NRc",
+   "relation": "HAS_SYMPTOM",
+   "source": "local data mining, factory FD002",
+   "direction": "rising",
+   "strength": 0.322,
+   "evidence": "corr -0.32 with RUL over 260 engines in FD002"
+  },
+  {
+   "subject": "FailureMode:HPC degradation",
+   "object": "Sensor:BPR",
+   "relation": "HAS_SYMPTOM",
+   "source": "local data mining, factory FD002",
+   "direction": "rising",
+   "strength": 0.724,
+   "evidence": "corr -0.72 with RUL over 260 engines in FD002"
+  },
+  {
+   "subject": "FailureMode:HPC degradation",
+   "object": "Sensor:htBleed",
+   "relation": "HAS_SYMPTOM",
+   "source": "local data mining, factory FD002",
+   "direction": "rising",
+   "strength": 0.649,
+   "evidence": "corr -0.65 with RUL over 260 engines in FD002"
+  },
+  {
+   "subject": "FailureMode:HPC degradation",
+   "object": "Sensor:W31",
+   "relation": "HAS_SYMPTOM",
+   "source": "local data mining, factory FD002",
+   "direction": "falling",
+   "strength": 0.484,
+   "evidence": "corr +0.48 with RUL over 260 engines in FD002"
+  },
+  {
+   "subject": "FailureMode:HPC degradation",
+   "object": "Sensor:W32",
+   "relation": "HAS_SYMPTOM",
+   "source": "local data mining, factory FD002",
+   "direction": "falling",
+   "strength": 0.479,
+   "evidence": "corr +0.48 with RUL over 260 engines in FD002"
+  }
+ ]
+}

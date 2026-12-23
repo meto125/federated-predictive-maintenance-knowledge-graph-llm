@@ -1,0 +1,535 @@
+{
+ "name": "cmapss-domain",
+ "entities": [
+  {
+   "id": "MachineModel:Turbofan (C-MAPSS)",
+   "type": "MachineModel",
+   "label": "Turbofan (C-MAPSS)"
+  },
+  {
+   "id": "Component:Fan",
+   "type": "Component",
+   "label": "Fan",
+   "description": "fan"
+  },
+  {
+   "id": "Component:LPC",
+   "type": "Component",
+   "label": "LPC",
+   "description": "low-pressure compressor"
+  },
+  {
+   "id": "Component:HPC",
+   "type": "Component",
+   "label": "HPC",
+   "description": "high-pressure compressor"
+  },
+  {
+   "id": "Component:Combustor",
+   "type": "Component",
+   "label": "Combustor",
+   "description": "combustor / burner"
+  },
+  {
+   "id": "Component:HPT",
+   "type": "Component",
+   "label": "HPT",
+   "description": "high-pressure turbine"
+  },
+  {
+   "id": "Component:LPT",
+   "type": "Component",
+   "label": "LPT",
+   "description": "low-pressure turbine"
+  },
+  {
+   "id": "OperatingCondition:condition0",
+   "type": "OperatingCondition",
+   "label": "condition 0 (alt 0 kft, Mach 0, TRA 100)"
+  },
+  {
+   "id": "OperatingCondition:condition1",
+   "type": "OperatingCondition",
+   "label": "condition 1 (alt 10 kft, Mach 0.25, TRA 100)"
+  },
+  {
+   "id": "OperatingCondition:condition2",
+   "type": "OperatingCondition",
+   "label": "condition 2 (alt 20 kft, Mach 0.7, TRA 100)"
+  },
+  {
+   "id": "OperatingCondition:condition3",
+   "type": "OperatingCondition",
+   "label": "condition 3 (alt 25 kft, Mach 0.62, TRA 60)"
+  },
+  {
+   "id": "OperatingCondition:condition4",
+   "type": "OperatingCondition",
+   "label": "condition 4 (alt 35 kft, Mach 0.84, TRA 100)"
+  },
+  {
+   "id": "OperatingCondition:condition5",
+   "type": "OperatingCondition",
+   "label": "condition 5 (alt 42 kft, Mach 0.84, TRA 100)"
+  },
+  {
+   "id": "Sensor:T24",
+   "type": "Sensor",
+   "label": "T24",
+   "description": "total temperature at LPC outlet",
+   "column": "s2"
+  },
+  {
+   "id": "Sensor:T30",
+   "type": "Sensor",
+   "label": "T30",
+   "description": "total temperature at HPC outlet",
+   "column": "s3"
+  },
+  {
+   "id": "Sensor:T50",
+   "type": "Sensor",
+   "label": "T50",
+   "description": "total temperature at LPT outlet",
+   "column": "s4"
+  },
+  {
+   "id": "Sensor:P30",
+   "type": "Sensor",
+   "label": "P30",
+   "description": "total pressure at HPC outlet",
+   "column": "s7"
+  },
+  {
+   "id": "Sensor:Nf",
+   "type": "Sensor",
+   "label": "Nf",
+   "description": "physical fan speed",
+   "column": "s8"
+  },
+  {
+   "id": "Sensor:Nc",
+   "type": "Sensor",
+   "label": "Nc",
+   "description": "physical core speed",
+   "column": "s9"
+  },
+  {
+   "id": "Sensor:Ps30",
+   "type": "Sensor",
+   "label": "Ps30",
+   "description": "static pressure at HPC outlet",
+   "column": "s11"
+  },
+  {
+   "id": "Sensor:phi",
+   "type": "Sensor",
+   "label": "phi",
+   "description": "ratio of fuel flow to Ps30",
+   "column": "s12"
+  },
+  {
+   "id": "Sensor:NRf",
+   "type": "Sensor",
+   "label": "NRf",
+   "description": "corrected fan speed",
+   "column": "s13"
+  },
+  {
+   "id": "Sensor:NRc",
+   "type": "Sensor",
+   "label": "NRc",
+   "description": "corrected core speed",
+   "column": "s14"
+  },
+  {
+   "id": "Sensor:BPR",
+   "type": "Sensor",
+   "label": "BPR",
+   "description": "bypass ratio",
+   "column": "s15"
+  },
+  {
+   "id": "Sensor:htBleed",
+   "type": "Sensor",
+   "label": "htBleed",
+   "description": "bleed enthalpy",
+   "column": "s17"
+  },
+  {
+   "id": "Sensor:W31",
+   "type": "Sensor",
+   "label": "W31",
+   "description": "HPT coolant bleed",
+   "column": "s20"
+  },
+  {
+   "id": "Sensor:W32",
+   "type": "Sensor",
+   "label": "W32",
+   "description": "LPT coolant bleed",
+   "column": "s21"
+  },
+  {
+   "id": "FailureMode:HPC degradation",
+   "type": "FailureMode",
+   "label": "HPC degradation"
+  },
+  {
+   "id": "MaintenanceAction:HPC borescope inspection",
+   "type": "MaintenanceAction",
+   "label": "HPC borescope inspection"
+  },
+  {
+   "id": "MaintenanceAction:On-wing compressor water wash",
+   "type": "MaintenanceAction",
+   "label": "On-wing compressor water wash"
+  },
+  {
+   "id": "MaintenanceAction:HPC module overhaul at shop visit",
+   "type": "MaintenanceAction",
+   "label": "HPC module overhaul at shop visit"
+  },
+  {
+   "id": "FailureMode:Fan degradation",
+   "type": "FailureMode",
+   "label": "Fan degradation"
+  },
+  {
+   "id": "MaintenanceAction:Fan blade inspection",
+   "type": "MaintenanceAction",
+   "label": "Fan blade inspection"
+  },
+  {
+   "id": "MaintenanceAction:Fan blade repair or replacement",
+   "type": "MaintenanceAction",
+   "label": "Fan blade repair or replacement"
+  }
+ ],
+ "facts": [
+  {
+   "subject": "MachineModel:Turbofan (C-MAPSS)",
+   "object": "Component:Fan",
+   "relation": "HAS_COMPONENT",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "MachineModel:Turbofan (C-MAPSS)",
+   "object": "Component:LPC",
+   "relation": "HAS_COMPONENT",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "MachineModel:Turbofan (C-MAPSS)",
+   "object": "Component:HPC",
+   "relation": "HAS_COMPONENT",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "MachineModel:Turbofan (C-MAPSS)",
+   "object": "Component:Combustor",
+   "relation": "HAS_COMPONENT",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "MachineModel:Turbofan (C-MAPSS)",
+   "object": "Component:HPT",
+   "relation": "HAS_COMPONENT",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "MachineModel:Turbofan (C-MAPSS)",
+   "object": "Component:LPT",
+   "relation": "HAS_COMPONENT",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "MachineModel:Turbofan (C-MAPSS)",
+   "object": "OperatingCondition:condition0",
+   "relation": "OPERATES_IN",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "MachineModel:Turbofan (C-MAPSS)",
+   "object": "OperatingCondition:condition1",
+   "relation": "OPERATES_IN",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "MachineModel:Turbofan (C-MAPSS)",
+   "object": "OperatingCondition:condition2",
+   "relation": "OPERATES_IN",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "MachineModel:Turbofan (C-MAPSS)",
+   "object": "OperatingCondition:condition3",
+   "relation": "OPERATES_IN",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "MachineModel:Turbofan (C-MAPSS)",
+   "object": "OperatingCondition:condition4",
+   "relation": "OPERATES_IN",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "MachineModel:Turbofan (C-MAPSS)",
+   "object": "OperatingCondition:condition5",
+   "relation": "OPERATES_IN",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "MachineModel:Turbofan (C-MAPSS)",
+   "object": "Sensor:T24",
+   "relation": "HAS_SENSOR",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "MachineModel:Turbofan (C-MAPSS)",
+   "object": "Sensor:T30",
+   "relation": "HAS_SENSOR",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "MachineModel:Turbofan (C-MAPSS)",
+   "object": "Sensor:T50",
+   "relation": "HAS_SENSOR",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "MachineModel:Turbofan (C-MAPSS)",
+   "object": "Sensor:P30",
+   "relation": "HAS_SENSOR",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "MachineModel:Turbofan (C-MAPSS)",
+   "object": "Sensor:Nf",
+   "relation": "HAS_SENSOR",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "MachineModel:Turbofan (C-MAPSS)",
+   "object": "Sensor:Nc",
+   "relation": "HAS_SENSOR",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "MachineModel:Turbofan (C-MAPSS)",
+   "object": "Sensor:Ps30",
+   "relation": "HAS_SENSOR",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "MachineModel:Turbofan (C-MAPSS)",
+   "object": "Sensor:phi",
+   "relation": "HAS_SENSOR",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "MachineModel:Turbofan (C-MAPSS)",
+   "object": "Sensor:NRf",
+   "relation": "HAS_SENSOR",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "MachineModel:Turbofan (C-MAPSS)",
+   "object": "Sensor:NRc",
+   "relation": "HAS_SENSOR",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "MachineModel:Turbofan (C-MAPSS)",
+   "object": "Sensor:BPR",
+   "relation": "HAS_SENSOR",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "MachineModel:Turbofan (C-MAPSS)",
+   "object": "Sensor:htBleed",
+   "relation": "HAS_SENSOR",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "MachineModel:Turbofan (C-MAPSS)",
+   "object": "Sensor:W31",
+   "relation": "HAS_SENSOR",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "MachineModel:Turbofan (C-MAPSS)",
+   "object": "Sensor:W32",
+   "relation": "HAS_SENSOR",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "Sensor:T24",
+   "object": "Component:LPC",
+   "relation": "MONITORS",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "Sensor:T30",
+   "object": "Component:HPC",
+   "relation": "MONITORS",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "Sensor:T50",
+   "object": "Component:LPT",
+   "relation": "MONITORS",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "Sensor:P30",
+   "object": "Component:HPC",
+   "relation": "MONITORS",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "Sensor:Nf",
+   "object": "Component:Fan",
+   "relation": "MONITORS",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "Sensor:Nc",
+   "object": "Component:HPC",
+   "relation": "MONITORS",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "Sensor:Nc",
+   "object": "Component:HPT",
+   "relation": "MONITORS",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "Sensor:Ps30",
+   "object": "Component:HPC",
+   "relation": "MONITORS",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "Sensor:phi",
+   "object": "Component:Combustor",
+   "relation": "MONITORS",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "Sensor:NRf",
+   "object": "Component:Fan",
+   "relation": "MONITORS",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "Sensor:NRc",
+   "object": "Component:HPC",
+   "relation": "MONITORS",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "Sensor:NRc",
+   "object": "Component:HPT",
+   "relation": "MONITORS",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "Sensor:BPR",
+   "object": "Component:Fan",
+   "relation": "MONITORS",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "Sensor:htBleed",
+   "object": "Component:HPC",
+   "relation": "MONITORS",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "Sensor:W31",
+   "object": "Component:HPT",
+   "relation": "MONITORS",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "Sensor:W32",
+   "object": "Component:LPT",
+   "relation": "MONITORS",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "FailureMode:HPC degradation",
+   "object": "Component:HPC",
+   "relation": "AFFECTS",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "FailureMode:HPC degradation",
+   "object": "MaintenanceAction:HPC borescope inspection",
+   "relation": "MITIGATED_BY",
+   "source": "domain knowledge: generic turbofan MRO practice"
+  },
+  {
+   "subject": "FailureMode:HPC degradation",
+   "object": "MaintenanceAction:On-wing compressor water wash",
+   "relation": "MITIGATED_BY",
+   "source": "domain knowledge: generic turbofan MRO practice"
+  },
+  {
+   "subject": "FailureMode:HPC degradation",
+   "object": "MaintenanceAction:HPC module overhaul at shop visit",
+   "relation": "MITIGATED_BY",
+   "source": "domain knowledge: generic turbofan MRO practice"
+  },
+  {
+   "subject": "MaintenanceAction:HPC borescope inspection",
+   "object": "Component:HPC",
+   "relation": "TARGETS",
+   "source": "domain knowledge: generic turbofan MRO practice"
+  },
+  {
+   "subject": "MaintenanceAction:On-wing compressor water wash",
+   "object": "Component:HPC",
+   "relation": "TARGETS",
+   "source": "domain knowledge: generic turbofan MRO practice"
+  },
+  {
+   "subject": "MaintenanceAction:HPC module overhaul at shop visit",
+   "object": "Component:HPC",
+   "relation": "TARGETS",
+   "source": "domain knowledge: generic turbofan MRO practice"
+  },
+  {
+   "subject": "FailureMode:Fan degradation",
+   "object": "Component:Fan",
+   "relation": "AFFECTS",
+   "source": "Saxena et al. (2008), C-MAPSS Table 2 / readme"
+  },
+  {
+   "subject": "FailureMode:Fan degradation",
+   "object": "MaintenanceAction:Fan blade inspection",
+   "relation": "MITIGATED_BY",
+   "source": "domain knowledge: generic turbofan MRO practice"
+  },
+  {
+   "subject": "FailureMode:Fan degradation",
+   "object": "MaintenanceAction:Fan blade repair or replacement",
+   "relation": "MITIGATED_BY",
+   "source": "domain knowledge: generic turbofan MRO practice"
+  },
+  {
+   "subject": "MaintenanceAction:Fan blade inspection",
+   "object": "Component:Fan",
+   "relation": "TARGETS",
+   "source": "domain knowledge: generic turbofan MRO practice"
+  },
+  {
+   "subject": "MaintenanceAction:Fan blade repair or replacement",
+   "object": "Component:Fan",
+   "relation": "TARGETS",
+   "source": "domain knowledge: generic turbofan MRO practice"
+  }
+ ]
+}

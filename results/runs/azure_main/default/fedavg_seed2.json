@@ -1,0 +1,478 @@
+{
+  "method": "fedavg",
+  "seed": 2,
+  "train_config": {
+    "rounds": 30,
+    "local_epochs": 1,
+    "batch_size": 256,
+    "lr": 0.001,
+    "strategy": "fedavg",
+    "mu": 0.0,
+    "finetune_epochs": 5,
+    "client_fraction": 1.0,
+    "dp_noise_multiplier": 0.0,
+    "dp_clip": 0.0,
+    "dp_delta": 1e-05,
+    "secure_aggregation": false
+  },
+  "best_round": 1,
+  "epsilon": null,
+  "n_params": 6148,
+  "total_mb": 4.42656,
+  "history": [
+    {
+      "round": 1,
+      "train_loss": 0.22566753835083794,
+      "val_loss": 0.20530959624931755,
+      "update_norm_median": 5.275622902000095,
+      "clipped_fraction": 0.0,
+      "cumulative_mb": 0.147552
+    },
+    {
+      "round": 2,
+      "train_loss": 0.04855214043088025,
+      "val_loss": 0.2731144670873925,
+      "update_norm_median": 2.7131115550368654,
+      "clipped_fraction": 0.0,
+      "cumulative_mb": 0.295104
+    },
+    {
+      "round": 3,
+      "train_loss": 0.06017197839717251,
+      "val_loss": 0.3397653110645128,
+      "update_norm_median": 2.0190275652008887,
+      "clipped_fraction": 0.0,
+      "cumulative_mb": 0.442656
+    },
+    {
+      "round": 4,
+      "train_loss": 0.06082177319191563,
+      "val_loss": 0.39059447878354553,
+      "update_norm_median": 1.6522078888026046,
+      "clipped_fraction": 0.0,
+      "cumulative_mb": 0.590208
+    },
+    {
+      "round": 5,
+      "train_loss": 0.07279103133587006,
+      "val_loss": 0.4235105825285147,
+      "update_norm_median": 1.5826810092830714,
+      "clipped_fraction": 0.0,
+      "cumulative_mb": 0.73776
+    },
+    {
+      "round": 6,
+      "train_loss": 0.0778041657641484,
+      "val_loss": 0.405093818637879,
+      "update_norm_median": 1.4844649281499407,
+      "clipped_fraction": 0.0,
+      "cumulative_mb": 0.885312
+    },
+    {
+      "round": 7,
+      "train_loss": 0.05941760880589959,
+      "val_loss": 0.39197025408951497,
+      "update_norm_median": 1.3589517887582,
+      "clipped_fraction": 0.0,
+      "cumulative_mb": 1.032864
+    },
+    {
+      "round": 8,
+      "train_loss": 0.05486670870469485,
+      "val_loss": 0.3785959176967448,
+      "update_norm_median": 1.2729168832881967,
+      "clipped_fraction": 0.0,
+      "cumulative_mb": 1.180416
+    },
+    {
+      "round": 9,
+      "train_loss": 0.06039120421522549,
+      "val_loss": 0.39593036448672775,
+      "update_norm_median": 1.460683921659129,
+      "clipped_fraction": 0.0,
+      "cumulative_mb": 1.327968
+    },
+    {
+      "round": 10,
+      "train_loss": 0.05459148082490013,
+      "val_loss": 0.3793724893826531,
+      "update_norm_median": 1.3228839202190332,
+      "clipped_fraction": 0.0,
+      "cumulative_mb": 1.47552
+    },
+    {
+      "round": 11,
+      "train_loss": 0.05738008933237861,
+      "val_loss": 0.3734712048801201,
+      "update_norm_median": 1.2669447599267745,
+      "clipped_fraction": 0.0,
+      "cumulative_mb": 1.623072
+    },
+    {
+      "round": 12,
+      "train_loss": 0.051247908975438884,
+      "val_loss": 0.3876888564912636,
+      "update_norm_median": 1.2140500776973624,
+      "clipped_fraction": 0.0,
+      "cumulative_mb": 1.770624
+    },
+    {
+      "round": 13,
+      "train_loss": 0.05271854459614502,
+      "val_loss": 0.3635446735586219,
+      "update_norm_median": 1.230808294456766,
+      "clipped_fraction": 0.0,
+      "cumulative_mb": 1.918176
+    },
+    {
+      "round": 14,
+      "train_loss": 0.0471505316296889,
+      "val_loss": 0.3764661283159337,
+      "update_norm_median": 1.3225536759023524,
+      "clipped_fraction": 0.0,
+      "cumulative_mb": 2.065728
+    },
+    {
+      "round": 15,
+      "train_loss": 0.03824399324795513,
+      "val_loss": 0.3376086501794564,
+      "update_norm_median": 1.292068342100601,
+      "clipped_fraction": 0.0,
+      "cumulative_mb": 2.21328
+    },
+    {
+      "round": 16,
+      "train_loss": 0.04328199514097702,
+      "val_loss": 0.31565323099143333,
+      "update_norm_median": 1.2763921271899727,
+      "clipped_fraction": 0.0,
+      "cumulative_mb": 2.360832
+    },
+    {
+      "round": 17,
+      "train_loss": 0.03230187860463364,
+      "val_loss": 0.3209743950914322,
+      "update_norm_median": 1.1592805518838247,
+      "clipped_fraction": 0.0,
+      "cumulative_mb": 2.508384
+    },
+    {
+      "round": 18,
+      "train_loss": 0.037511801259422946,
+      "val_loss": 0.3399835877774104,
+      "update_norm_median": 1.3666350057786523,
+      "clipped_fraction": 0.0,
+      "cumulative_mb": 2.655936
+    },
+    {
+      "round": 19,
+      "train_loss": 0.03915963788493519,
+      "val_loss": 0.30506562293298173,
+      "update_norm_median": 1.2939039629330338,
+      "clipped_fraction": 0.0,
+      "cumulative_mb": 2.803488
+    },
+    {
+      "round": 20,
+      "train_loss": 0.03614287948284249,
+      "val_loss": 0.33058067485311415,
+      "update_norm_median": 1.26692691031896,
+      "clipped_fraction": 0.0,
+      "cumulative_mb": 2.95104
+    },
+    {
+      "round": 21,
+      "train_loss": 0.03340110211213847,
+      "val_loss": 0.31797891137146683,
+      "update_norm_median": 1.1655679991157695,
+      "clipped_fraction": 0.0,
+      "cumulative_mb": 3.098592
+    },
+    {
+      "round": 22,
+      "train_loss": 0.03422453849030014,
+      "val_loss": 0.31189969291557074,
+      "update_norm_median": 1.2907403697620967,
+      "clipped_fraction": 0.0,
+      "cumulative_mb": 3.246144
+    },
+    {
+      "round": 23,
+      "train_loss": 0.041970724668501665,
+      "val_loss": 0.3380971843908339,
+      "update_norm_median": 1.2219020185042846,
+      "clipped_fraction": 0.0,
+      "cumulative_mb": 3.393696
+    },
+    {
+      "round": 24,
+      "train_loss": 0.03820379845107078,
+      "val_loss": 0.31869167477770494,
+      "update_norm_median": 1.106710722081985,
+      "clipped_fraction": 0.0,
+      "cumulative_mb": 3.541248
+    },
+    {
+      "round": 25,
+      "train_loss": 0.03089937673688365,
+      "val_loss": 0.3249818000259405,
+      "update_norm_median": 1.2084180518756324,
+      "clipped_fraction": 0.0,
+      "cumulative_mb": 3.6888
+    },
+    {
+      "round": 26,
+      "train_loss": 0.03002942556928629,
+      "val_loss": 0.36949089014094816,
+      "update_norm_median": 1.1706779981325097,
+      "clipped_fraction": 0.0,
+      "cumulative_mb": 3.836352
+    },
+    {
+      "round": 27,
+      "train_loss": 0.03258633385184016,
+      "val_loss": 0.3543940098270359,
+      "update_norm_median": 1.1296051671277296,
+      "clipped_fraction": 0.0,
+      "cumulative_mb": 3.983904
+    },
+    {
+      "round": 28,
+      "train_loss": 0.03321057472063171,
+      "val_loss": 0.3433092199318554,
+      "update_norm_median": 1.279113303445749,
+      "clipped_fraction": 0.0,
+      "cumulative_mb": 4.131456
+    },
+    {
+      "round": 29,
+      "train_loss": 0.029106105387563457,
+      "val_loss": 0.37596526405674474,
+      "update_norm_median": 1.2292523591432758,
+      "clipped_fraction": 0.0,
+      "cumulative_mb": 4.279008
+    },
+    {
+      "round": 30,
+      "train_loss": 0.03403878862613799,
+      "val_loss": 0.3255005789763247,
+      "update_norm_median": 1.301981022099754,
+      "clipped_fraction": 0.0,
+      "cumulative_mb": 4.42656
+    }
+  ],
+  "test": {
+    "overall": {
+      "pr_auc": 0.898169854085863,
+      "roc_auc": 0.9590817837681858,
+      "f1": 0.9004457652303121,
+      "macro_component_pr_auc": 0.7328597755871266,
+      "positive_rate": 0.017411259934306145,
+      "threshold": 0.9160375343747886,
+      "n": 40089
+    },
+    "by_client": {
+      "model1": {
+        "pr_auc": 0.7474983686220353,
+        "roc_auc": 0.8842013888888889,
+        "f1": 0.8067632850241546,
+        "macro_component_pr_auc": 0.7517506620592819,
+        "positive_rate": 0.03105590119957924,
+        "threshold": 0.9162746667861938,
+        "n": 7728
+      },
+      "model3": {
+        "pr_auc": 0.985586690212223,
+        "roc_auc": 0.9997846713700592,
+        "f1": 0.9372384937238494,
+        "macro_component_pr_auc": 0.9792768644010513,
+        "positive_rate": 0.01384205836802721,
+        "threshold": 0.9124669432640076,
+        "n": 16905
+      },
+      "model4": {
+        "pr_auc": 0.9822555851945332,
+        "roc_auc": 0.9996339356054922,
+        "f1": 0.947136563876652,
+        "macro_component_pr_auc": 0.9519977463539941,
+        "positive_rate": 0.014492753893136978,
+        "threshold": 0.9198243021965027,
+        "n": 15456
+      }
+    }
+  },
+  "held_out": {
+    "mean": {
+      "pr_auc": 0.661461665942845,
+      "roc_auc": 0.8528470215285116,
+      "f1": 0.6907894736842105,
+      "macro_component_pr_auc": 0.7134971805349528,
+      "positive_rate": 0.023870417848229408,
+      "threshold": 0.9160375343747886,
+      "n": 8211.0
+    },
+    "per_model": [
+      {
+        "pr_auc": 0.661461665942845,
+        "roc_auc": 0.8528470215285116,
+        "f1": 0.6907894736842105,
+        "macro_component_pr_auc": 0.7134971805349528,
+        "positive_rate": 0.023870417848229408,
+        "threshold": 0.9160375343747886,
+        "n": 8211
+      }
+    ]
+  },
+  "test_personalized": {
+    "overall": {
+      "pr_auc": 0.9965360749056167,
+      "roc_auc": 0.999937733947779,
+      "f1": 0.9709425939050319,
+      "macro_component_pr_auc": 0.9935178335525805,
+      "positive_rate": 0.017411259934306145,
+      "threshold": 0.976424598550222,
+      "n": 40089
+    },
+    "by_client": {
+      "model1": {
+        "pr_auc": 0.9981410412658569,
+        "roc_auc": 0.9999454683048432,
+        "f1": 0.9855072463768116,
+        "macro_component_pr_auc": 0.995864032063098,
+        "positive_rate": 0.03105590119957924,
+        "threshold": 0.9776163101196289,
+        "n": 7728
+      },
+      "model3": {
+        "pr_auc": 0.9991273557335809,
+        "roc_auc": 0.9999871828196464,
+        "f1": 0.9872340425531915,
+        "macro_component_pr_auc": 0.9991783833512216,
+        "positive_rate": 0.01384205836802721,
+        "threshold": 0.9955940842628479,
+        "n": 16905
+      },
+      "model4": {
+        "pr_auc": 0.9908679236140117,
+        "roc_auc": 0.9998452506002401,
+        "f1": 0.9388646288209607,
+        "macro_component_pr_auc": 0.9769349408048207,
+        "positive_rate": 0.014492753893136978,
+        "threshold": 0.954862117767334,
+        "n": 15456
+      }
+    }
+  },
+  "seconds": 257.4,
+  "setup": {
+    "dataset": "azure",
+    "n_clients": 3,
+    "held_out": "model2",
+    "features": [
+      "volt_mean_3h",
+      "volt_std_3h",
+      "rotate_mean_3h",
+      "rotate_std_3h",
+      "pressure_mean_3h",
+      "pressure_std_3h",
+      "vibration_mean_3h",
+      "vibration_std_3h",
+      "volt_mean_24h",
+      "volt_std_24h",
+      "rotate_mean_24h",
+      "rotate_std_24h",
+      "pressure_mean_24h",
+      "pressure_std_24h",
+      "vibration_mean_24h",
+      "vibration_std_24h",
+      "error1_count_24h",
+      "error2_count_24h",
+      "error3_count_24h",
+      "error4_count_24h",
+      "error5_count_24h",
+      "comp1_days_since_replacement",
+      "comp2_days_since_replacement",
+      "comp3_days_since_replacement",
+      "comp4_days_since_replacement",
+      "age"
+    ],
+    "components": [
+      "comp1",
+      "comp2",
+      "comp3",
+      "comp4"
+    ],
+    "horizon_hours": 24,
+    "clients": {
+      "model1": {
+        "machines": 16,
+        "samples": {
+          "train": 30816,
+          "val": 7680,
+          "test": 7728
+        },
+        "positive_rate_train": 0.028751298785209656,
+        "failure_windows_by_component": {
+          "comp1": 168,
+          "comp2": 208,
+          "comp3": 358,
+          "comp4": 208
+        }
+      },
+      "model3": {
+        "machines": 35,
+        "samples": {
+          "train": 67410,
+          "val": 16800,
+          "test": 16905
+        },
+        "positive_rate_train": 0.01697077602148056,
+        "failure_windows_by_component": {
+          "comp1": 368,
+          "comp2": 472,
+          "comp3": 0,
+          "comp4": 360
+        }
+      },
+      "model4": {
+        "machines": 32,
+        "samples": {
+          "train": 61632,
+          "val": 15360,
+          "test": 15456
+        },
+        "positive_rate_train": 0.014375649392604828,
+        "failure_windows_by_component": {
+          "comp1": 320,
+          "comp2": 422,
+          "comp3": 0,
+          "comp4": 200
+        }
+      },
+      "model2": {
+        "machines": 17,
+        "samples": {
+          "train": 32742,
+          "val": 8160,
+          "test": 8211
+        },
+        "positive_rate_train": 0.026327041909098625,
+        "failure_windows_by_component": {
+          "comp1": 184,
+          "comp2": 216,
+          "comp3": 334,
+          "comp4": 184
+        }
+      }
+    }
+  },
+  "study": "azure_main",
+  "variant": "default",
+  "dataset": "azure",
+  "overrides": {
+    "train": {
+      "finetune_epochs": 5
+    }
+  },
+  "device": "mps"
+}

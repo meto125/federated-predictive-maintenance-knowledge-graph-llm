@@ -1,0 +1,209 @@
+{
+  "method": "centralized",
+  "seed": 3,
+  "train_config": {
+    "rounds": 30,
+    "local_epochs": 1,
+    "batch_size": 256,
+    "lr": 0.001,
+    "strategy": "fedavg",
+    "mu": 0.0,
+    "finetune_epochs": 0,
+    "client_fraction": 1.0,
+    "dp_noise_multiplier": 0.0,
+    "dp_clip": 0.0,
+    "dp_delta": 1e-05,
+    "secure_aggregation": false
+  },
+  "best_epoch": 4,
+  "test": {
+    "overall": {
+      "rmse": 15.152220726013184,
+      "mae": 10.62458324432373,
+      "nasa_score": 3146.2050405901005,
+      "n": 459
+    },
+    "by_client": {
+      "centralized": {
+        "rmse": 15.152220726013184,
+        "mae": 10.62458324432373,
+        "nasa_score": 3146.2050405901005,
+        "n": 459
+      }
+    },
+    "by_source": {
+      "FD001": {
+        "rmse": 14.668553352355957,
+        "mae": 10.209738731384277,
+        "nasa_score": 493.27908074234705,
+        "n": 100
+      },
+      "FD002": {
+        "rmse": 14.854361534118652,
+        "mae": 10.691670417785645,
+        "nasa_score": 1232.647682851698,
+        "n": 259
+      },
+      "FD003": {
+        "rmse": 16.345083236694336,
+        "mae": 10.865665435791016,
+        "nasa_score": 1420.2782769960559,
+        "n": 100
+      }
+    }
+  },
+  "held_out": {
+    "mean": {
+      "rmse": 18.165355682373047,
+      "mae": 13.148209571838379,
+      "nasa_score": 1685.0561666594056,
+      "n": 248.0
+    },
+    "per_model": [
+      {
+        "rmse": 18.165355682373047,
+        "mae": 13.148209571838379,
+        "nasa_score": 1685.0561666594056,
+        "n": 248
+      }
+    ]
+  },
+  "mia_auc": 0.5560905009451796,
+  "n_params": 55873,
+  "seconds": 281.7,
+  "setup": {
+    "dataset": "cmapss",
+    "partition": "natural",
+    "n_clients": 3,
+    "alpha": null,
+    "heterogeneity_js": 1.0,
+    "sensors": [
+      "s2:T24",
+      "s3:T30",
+      "s4:T50",
+      "s7:P30",
+      "s8:Nf",
+      "s9:Nc",
+      "s11:Ps30",
+      "s12:phi",
+      "s13:NRf",
+      "s14:NRc",
+      "s15:BPR",
+      "s17:htBleed",
+      "s20:W31",
+      "s21:W32"
+    ],
+    "sensor_votes": {
+      "FD001": [
+        "s2",
+        "s3",
+        "s4",
+        "s7",
+        "s8",
+        "s9",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "s17",
+        "s20",
+        "s21"
+      ],
+      "FD002": [
+        "s2",
+        "s3",
+        "s4",
+        "s7",
+        "s8",
+        "s9",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "s17",
+        "s20",
+        "s21"
+      ],
+      "FD003": [
+        "s2",
+        "s3",
+        "s4",
+        "s7",
+        "s8",
+        "s9",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s17"
+      ]
+    },
+    "condition_norm": true,
+    "held_out": "FD004",
+    "clients": {
+      "FD001": {
+        "sources": [
+          "FD001"
+        ],
+        "fault_modes": [
+          "HPC degradation"
+        ],
+        "operating_conditions": [
+          0
+        ],
+        "train_engines": 80,
+        "val_engines": 20,
+        "test_engines": 100,
+        "train_windows": 14007,
+        "val_windows": 3724
+      },
+      "FD002": {
+        "sources": [
+          "FD002"
+        ],
+        "fault_modes": [
+          "HPC degradation"
+        ],
+        "operating_conditions": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "train_engines": 208,
+        "val_engines": 52,
+        "test_engines": 259,
+        "train_windows": 37000,
+        "val_windows": 9219
+      },
+      "FD003": {
+        "sources": [
+          "FD003"
+        ],
+        "fault_modes": [
+          "Fan degradation",
+          "HPC degradation"
+        ],
+        "operating_conditions": [
+          0
+        ],
+        "train_engines": 80,
+        "val_engines": 20,
+        "test_engines": 100,
+        "train_windows": 17882,
+        "val_windows": 3938
+      }
+    }
+  },
+  "study": "cmapss_main",
+  "variant": "default",
+  "dataset": "cmapss",
+  "overrides": {
+    "train": {}
+  },
+  "device": "mps"
+}

@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Raw datasets are downloaded with scripts/download_data.sh, never committed
+data/*
+!data/CHECKSUMS.sha256
+!data/README.md
+
+# Model checkpoints and caches are reproducible and large; per-run JSON records,
+# tables, figures, KG exports and cached LLM answers under results/ ARE committed.
+*.pt
+results/cache/
+
+# This PC's full run: keep the two small trained models, skip the rebuilt feature cache
+!full_results/**/*.pt
+full_results/cache/

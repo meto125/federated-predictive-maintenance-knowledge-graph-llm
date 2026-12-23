@@ -1,0 +1,810 @@
+item,evidence_and_facts,explanation,correctness_1to5,usefulness_1to5,clarity_1to5,notes
+1,"[E1] The model predicts a remaining useful life of 38 cycles.
+[E2] Sensor Nc (physical core speed) is +1.6 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -24.5 cycles).
+[E3] Sensor Nf (physical fan speed) is +1.9 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -8.4 cycles).
+[E4] Sensor Ps30 (static pressure at HPC outlet) is +1.1 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -8.0 cycles).
+[F1] Fan degradation affects the Fan.
+[F2] HPC degradation affects the HPC.
+[F3] Fan degradation is addressed by: Fan blade inspection.
+[F4] Fan degradation is addressed by: Fan blade repair or replacement.
+[F5] HPC degradation is addressed by: HPC borescope inspection.
+[F6] HPC degradation is addressed by: On-wing compressor water wash.
+[F7] HPC degradation is addressed by: HPC module overhaul at shop visit.
+[F8] Fan degradation shows as Nc rising before failure (strength 0.62, corr -0.62 with RUL over 249 engines in FD004).
+[F9] Fan degradation shows as Nf rising before failure (strength 0.57, corr -0.57 with RUL over 249 engines in FD004).
+[F10] Fan degradation shows as Ps30 rising before failure (strength 0.76, corr -0.76 with RUL over 249 engines in FD004).
+[F11] Fan degradation shows as T50 rising before failure (strength 0.72, corr -0.72 with RUL over 249 engines in FD004).
+[F12] HPC degradation shows as Nc rising before failure (strength 0.62, corr -0.62 with RUL over 249 engines in FD004).
+[F13] HPC degradation shows as Nf rising before failure (strength 0.57, corr -0.57 with RUL over 249 engines in FD004).
+[F14] HPC degradation shows as Ps30 rising before failure (strength 0.76, corr -0.76 with RUL over 249 engines in FD004).
+[F15] HPC degradation shows as T50 rising before failure (strength 0.72, corr -0.72 with RUL over 249 engines in FD004).
+[F16] Sensor Nc (physical core speed) monitors the HPC.","{
+ ""summary"": ""The model predicts a remaining useful life of 38 cycles for engine 44 at factory FD004. The main drivers are the rising sensor Nc (physical core speed) and Nf (physical fan speed) levels, which are outside the normal range for their operating conditions."",
+ ""likely_cause"": ""The rising sensor levels indicate potential issues with the engine's core and fan speeds, which are critical for its performance and longevity."",
+ ""recommended_actions"": [
+  {
+   ""action"": ""Inspect and clean the engine's core and fan systems to ensure they are operating within normal parameters."",
+   ""citations"": [
+    ""E2"",
+    ""E3""
+   ]
+  }
+ ],
+ ""caveats"": ""There is some uncertainty in the model's prediction, as the sensor readings are only indicative of potential issues.""
+}",,,,
+2,"[E1] The model predicts a remaining useful life of 49 cycles.
+[E2] Sensor Ps30 (static pressure at HPC outlet) is +0.4 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -24.5 cycles).
+[E3] Sensor T50 (total temperature at LPT outlet) is -0.3 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -12.1 cycles).
+[E4] Sensor P30 (total pressure at HPC outlet) is -1.5 std from this factory's normal level for its operating condition, falling over the last 30 cycles; it lowers the predicted RUL (attribution -10.5 cycles).
+[F1] HPC degradation affects the HPC.
+[F2] HPC degradation is addressed by: HPC borescope inspection.
+[F3] HPC degradation is addressed by: On-wing compressor water wash.
+[F4] HPC degradation is addressed by: HPC module overhaul at shop visit.
+[F5] HPC degradation shows as Ps30 rising before failure (strength 0.77, corr -0.77 with RUL over 260 engines in FD002).
+[F6] HPC degradation shows as T50 rising before failure (strength 0.74, corr -0.74 with RUL over 260 engines in FD002).
+[F7] HPC degradation shows as P30 falling before failure (strength 0.51, corr +0.51 with RUL over 260 engines in FD002).
+[F8] HPC degradation shows as BPR rising before failure (strength 0.72, corr -0.72 with RUL over 260 engines in FD002).
+[F9] Sensor Ps30 (static pressure at HPC outlet) monitors the HPC.
+[F10] Sensor T50 (total temperature at LPT outlet) monitors the LPT.
+[F11] Sensor P30 (total pressure at HPC outlet) monitors the HPC.
+[F12] Action 'HPC borescope inspection' acts on the HPC.
+[F13] Action 'On-wing compressor water wash' acts on the HPC.
+[F14] Action 'HPC module overhaul at shop visit' acts on the HPC.","{
+ ""summary"": ""The model predicts a remaining useful life of 49 cycles, with Ps30 and P30 sensors deviating from normal levels, indicating HPC degradation."",
+ ""likely_cause"": ""The static pressure (Ps30) and total pressure (P30) sensors at the HPC outlet are deviating from their normal levels, which is a sign of HPC degradation."",
+ ""recommended_actions"": [
+  {
+   ""action"": ""Perform HPC borescope inspection"",
+   ""citations"": [
+    ""[F2]""
+   ]
+  }
+ ],
+ ""caveats"": ""The current RUL of 49 cycles is very low, and immediate action is recommended to prevent failure.""
+}",,,,
+3,"[E1] The model predicts a remaining useful life of 14 cycles.
+[E2] Sensor T24 (total temperature at LPC outlet) is +2.7 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -29.8 cycles).
+[E3] Sensor Nc (physical core speed) is -1.5 std from this factory's normal level for its operating condition, falling over the last 30 cycles; it raises the predicted RUL (attribution +26.7 cycles).
+[E4] Sensor Ps30 (static pressure at HPC outlet) is +2.0 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -26.5 cycles).
+[F1] Fan degradation affects the Fan.
+[F2] HPC degradation affects the HPC.
+[F3] Fan degradation is addressed by: Fan blade inspection.
+[F4] Fan degradation is addressed by: Fan blade repair or replacement.
+[F5] HPC degradation is addressed by: HPC borescope inspection.
+[F6] HPC degradation is addressed by: On-wing compressor water wash.
+[F7] HPC degradation is addressed by: HPC module overhaul at shop visit.
+[F8] Fan degradation shows as T24 rising before failure (strength 0.68, corr -0.68 with RUL over 100 engines in FD003).
+[F9] Fan degradation shows as Nc rising before failure (strength 0.64, corr -0.64 with RUL over 100 engines in FD003).
+[F10] Fan degradation shows as Ps30 rising before failure (strength 0.81, corr -0.80 with RUL over 100 engines in FD003).
+[F11] Fan degradation shows as T50 rising before failure (strength 0.77, corr -0.77 with RUL over 100 engines in FD003).
+[F12] HPC degradation shows as T24 rising before failure (strength 0.68, corr -0.68 with RUL over 100 engines in FD003).
+[F13] HPC degradation shows as Nc rising before failure (strength 0.64, corr -0.64 with RUL over 100 engines in FD003).
+[F14] HPC degradation shows as Ps30 rising before failure (strength 0.81, corr -0.80 with RUL over 100 engines in FD003).
+[F15] HPC degradation shows as T50 rising before failure (strength 0.77, corr -0.77 with RUL over 100 engines in FD003).
+[F16] Sensor T24 (total temperature at LPC outlet) monitors the LPC.","{
+ ""summary"": ""The model predicts a remaining useful life of 14 cycles for engine 26 at factory FD003. The main drivers are the rising total temperature at LPC outlet (Sensor T24) and the rising static pressure at HPC outlet (Sensor Ps30)."",
+ ""likely_cause"": ""The rising total temperature at LPC outlet and the rising static pressure at HPC outlet are likely contributing to the engine's reduced remaining useful life."",
+ ""recommended_actions"": [
+  {
+   ""action"": ""Inspect and clean the LPC outlet and HPC outlet areas to reduce heat transfer and pressure build-up."",
+   ""citations"": [
+    ""E2"",
+    ""E4""
+   ]
+  }
+ ],
+ ""caveats"": ""The model's prediction may be subject to variability and should be monitored for further updates.""
+}",,,,
+4,"[E1] The model predicts a remaining useful life of 28 cycles.
+[E2] Sensor Nc (physical core speed) is +1.3 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -27.8 cycles).
+[E3] Sensor NRf (corrected fan speed) is +1.6 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -12.4 cycles).
+[E4] Sensor Nf (physical fan speed) is +1.5 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -10.2 cycles).
+[F1] Fan degradation affects the Fan.
+[F2] HPC degradation affects the HPC.
+[F3] Fan degradation is addressed by: Fan blade inspection.
+[F4] Fan degradation is addressed by: Fan blade repair or replacement.
+[F5] HPC degradation is addressed by: HPC borescope inspection.
+[F6] HPC degradation is addressed by: On-wing compressor water wash.
+[F7] HPC degradation is addressed by: HPC module overhaul at shop visit.
+[F8] Fan degradation shows as Nc rising before failure (strength 0.64, corr -0.64 with RUL over 100 engines in FD003).
+[F9] Fan degradation shows as NRf rising before failure (strength 0.64, corr -0.63 with RUL over 100 engines in FD003).
+[F10] Fan degradation shows as Nf rising before failure (strength 0.63, corr -0.63 with RUL over 100 engines in FD003).
+[F11] Fan degradation shows as Ps30 rising before failure (strength 0.81, corr -0.80 with RUL over 100 engines in FD003).
+[F12] HPC degradation shows as Nc rising before failure (strength 0.64, corr -0.64 with RUL over 100 engines in FD003).
+[F13] HPC degradation shows as NRf rising before failure (strength 0.64, corr -0.63 with RUL over 100 engines in FD003).
+[F14] HPC degradation shows as Nf rising before failure (strength 0.63, corr -0.63 with RUL over 100 engines in FD003).
+[F15] HPC degradation shows as Ps30 rising before failure (strength 0.81, corr -0.80 with RUL over 100 engines in FD003).
+[F16] Sensor Nc (physical core speed) monitors the HPC.","{
+ ""summary"": ""The model predicts a remaining useful life of 28 cycles. [E1] Main drivers: Sensor Nc (physical core speed) is +1.3 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -27.8 cycles).; Sensor NRf (corrected fan speed) is +1.6 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -12.4 cycles).; Sensor Nf (physical fan speed) is +1.5 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -10.2 cycles). [E2][E3][E4]"",
+ ""likely_cause"": ""Fan degradation affects the Fan. [F1] HPC degradation affects the HPC. [F2] Fan degradation shows as Nc rising before failure (strength 0.64, corr -0.64 with RUL over 100 engines in FD003). [F8]"",
+ ""recommended_actions"": [
+  {
+   ""action"": ""Fan blade inspection"",
+   ""citations"": [
+    ""F3""
+   ]
+  },
+  {
+   ""action"": ""Fan blade repair or replacement"",
+   ""citations"": [
+    ""F4""
+   ]
+  },
+  {
+   ""action"": ""HPC borescope inspection"",
+   ""citations"": [
+    ""F5""
+   ]
+  },
+  {
+   ""action"": ""On-wing compressor water wash"",
+   ""citations"": [
+    ""F6""
+   ]
+  },
+  {
+   ""action"": ""HPC module overhaul at shop visit"",
+   ""citations"": [
+    ""F7""
+   ]
+  }
+ ],
+ ""caveats"": ""Template explanation; correlations mined from historical data are not proof of cause.""
+}",,,,
+5,"[E1] The model predicts a remaining useful life of 59 cycles.
+[E2] Sensor Nc (physical core speed) is +0.8 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -21.1 cycles).
+[E3] Sensor Ps30 (static pressure at HPC outlet) is -0.3 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -10.8 cycles).
+[E4] Sensor NRf (corrected fan speed) is +1.1 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -8.5 cycles).
+[F1] Fan degradation affects the Fan.
+[F2] HPC degradation affects the HPC.
+[F3] Fan degradation is addressed by: Fan blade inspection.
+[F4] Fan degradation is addressed by: Fan blade repair or replacement.
+[F5] HPC degradation is addressed by: HPC borescope inspection.
+[F6] HPC degradation is addressed by: On-wing compressor water wash.
+[F7] HPC degradation is addressed by: HPC module overhaul at shop visit.
+[F8] Fan degradation shows as Nc rising before failure (strength 0.62, corr -0.62 with RUL over 249 engines in FD004).
+[F9] Fan degradation shows as Ps30 rising before failure (strength 0.76, corr -0.76 with RUL over 249 engines in FD004).
+[F10] Fan degradation shows as NRf rising before failure (strength 0.57, corr -0.57 with RUL over 249 engines in FD004).
+[F11] Fan degradation shows as T50 rising before failure (strength 0.72, corr -0.72 with RUL over 249 engines in FD004).
+[F12] HPC degradation shows as Nc rising before failure (strength 0.62, corr -0.62 with RUL over 249 engines in FD004).
+[F13] HPC degradation shows as Ps30 rising before failure (strength 0.76, corr -0.76 with RUL over 249 engines in FD004).
+[F14] HPC degradation shows as NRf rising before failure (strength 0.57, corr -0.57 with RUL over 249 engines in FD004).
+[F15] HPC degradation shows as T50 rising before failure (strength 0.72, corr -0.72 with RUL over 249 engines in FD004).
+[F16] Sensor Nc (physical core speed) monitors the HPC.","{
+ ""summary"": ""The model predicts a remaining useful life of 59 cycles for engine 64 at factory FD004. The main drivers are the rising sensor Nc (physical core speed) and the rising sensor NRf (corrected fan speed)."",
+ ""likely_cause"": ""The rising sensor Nc (physical core speed) and the rising sensor NRf (corrected fan speed) are likely causing the engine to operate outside its normal parameters, which is reducing its remaining useful life."",
+ ""recommended_actions"": [
+  {
+   ""action"": ""Inspect and clean the physical core speed and corrected fan speed sensors to ensure they are not malfunctioning or misaligned."",
+   ""citations"": [
+    ""E2"",
+    ""E4""
+   ]
+  }
+ ],
+ ""caveats"": ""There is uncertainty in the model's prediction and the actual remaining useful life could be different.""
+}",,,,
+6,"[E1] The model predicts a remaining useful life of 12 cycles.
+[E2] Sensor Ps30 (static pressure at HPC outlet) is +2.1 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -26.5 cycles).
+[E3] Sensor NRc (corrected core speed) is -2.3 std from this factory's normal level for its operating condition, falling over the last 30 cycles; it lowers the predicted RUL (attribution -16.9 cycles).
+[E4] Sensor Nf (physical fan speed) is -2.0 std from this factory's normal level for its operating condition, falling over the last 30 cycles; it lowers the predicted RUL (attribution -16.6 cycles).
+[F1] Fan degradation affects the Fan.
+[F2] HPC degradation affects the HPC.
+[F3] Fan degradation is addressed by: Fan blade inspection.
+[F4] Fan degradation is addressed by: Fan blade repair or replacement.
+[F5] HPC degradation is addressed by: HPC borescope inspection.
+[F6] HPC degradation is addressed by: On-wing compressor water wash.
+[F7] HPC degradation is addressed by: HPC module overhaul at shop visit.
+[F8] Fan degradation shows as Ps30 rising before failure (strength 0.76, corr -0.76 with RUL over 249 engines in FD004).
+[F9] Fan degradation shows as NRc rising before failure (strength 0.55, corr -0.55 with RUL over 249 engines in FD004).
+[F10] Fan degradation shows as Nf rising before failure (strength 0.57, corr -0.57 with RUL over 249 engines in FD004).
+[F11] Fan degradation shows as T50 rising before failure (strength 0.72, corr -0.72 with RUL over 249 engines in FD004).
+[F12] HPC degradation shows as Ps30 rising before failure (strength 0.76, corr -0.76 with RUL over 249 engines in FD004).
+[F13] HPC degradation shows as NRc rising before failure (strength 0.55, corr -0.55 with RUL over 249 engines in FD004).
+[F14] HPC degradation shows as Nf rising before failure (strength 0.57, corr -0.57 with RUL over 249 engines in FD004).
+[F15] HPC degradation shows as T50 rising before failure (strength 0.72, corr -0.72 with RUL over 249 engines in FD004).
+[F16] Sensor Ps30 (static pressure at HPC outlet) monitors the HPC.","{
+ ""summary"": ""The model predicts a remaining useful life of 12 cycles. [E1] Main drivers: Sensor Ps30 (static pressure at HPC outlet) is +2.1 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -26.5 cycles).; Sensor NRc (corrected core speed) is -2.3 std from this factory's normal level for its operating condition, falling over the last 30 cycles; it lowers the predicted RUL (attribution -16.9 cycles).; Sensor Nf (physical fan speed) is -2.0 std from this factory's normal level for its operating condition, falling over the last 30 cycles; it lowers the predicted RUL (attribution -16.6 cycles). [E2][E3][E4]"",
+ ""likely_cause"": ""Fan degradation affects the Fan. [F1] HPC degradation affects the HPC. [F2] Fan degradation shows as Ps30 rising before failure (strength 0.76, corr -0.76 with RUL over 249 engines in FD004). [F8]"",
+ ""recommended_actions"": [
+  {
+   ""action"": ""Fan blade inspection"",
+   ""citations"": [
+    ""F3""
+   ]
+  },
+  {
+   ""action"": ""Fan blade repair or replacement"",
+   ""citations"": [
+    ""F4""
+   ]
+  },
+  {
+   ""action"": ""HPC borescope inspection"",
+   ""citations"": [
+    ""F5""
+   ]
+  },
+  {
+   ""action"": ""On-wing compressor water wash"",
+   ""citations"": [
+    ""F6""
+   ]
+  },
+  {
+   ""action"": ""HPC module overhaul at shop visit"",
+   ""citations"": [
+    ""F7""
+   ]
+  }
+ ],
+ ""caveats"": ""Template explanation; correlations mined from historical data are not proof of cause.""
+}",,,,
+7,"[E1] The model predicts a remaining useful life of 38 cycles.
+[E2] Sensor Nc (physical core speed) is +1.6 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -24.5 cycles).
+[E3] Sensor Nf (physical fan speed) is +1.9 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -8.4 cycles).
+[E4] Sensor Ps30 (static pressure at HPC outlet) is +1.1 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -8.0 cycles).
+[F1] Fan degradation affects the Fan.
+[F2] HPC degradation affects the HPC.
+[F3] Fan degradation is addressed by: Fan blade inspection.
+[F4] Fan degradation is addressed by: Fan blade repair or replacement.
+[F5] HPC degradation is addressed by: HPC borescope inspection.
+[F6] HPC degradation is addressed by: On-wing compressor water wash.
+[F7] HPC degradation is addressed by: HPC module overhaul at shop visit.
+[F8] Fan degradation shows as Nc rising before failure (strength 0.62, corr -0.62 with RUL over 249 engines in FD004).
+[F9] Fan degradation shows as Nf rising before failure (strength 0.57, corr -0.57 with RUL over 249 engines in FD004).
+[F10] Fan degradation shows as Ps30 rising before failure (strength 0.76, corr -0.76 with RUL over 249 engines in FD004).
+[F11] Fan degradation shows as T50 rising before failure (strength 0.72, corr -0.72 with RUL over 249 engines in FD004).
+[F12] HPC degradation shows as Nc rising before failure (strength 0.62, corr -0.62 with RUL over 249 engines in FD004).
+[F13] HPC degradation shows as Nf rising before failure (strength 0.57, corr -0.57 with RUL over 249 engines in FD004).
+[F14] HPC degradation shows as Ps30 rising before failure (strength 0.76, corr -0.76 with RUL over 249 engines in FD004).
+[F15] HPC degradation shows as T50 rising before failure (strength 0.72, corr -0.72 with RUL over 249 engines in FD004).
+[F16] Sensor Nc (physical core speed) monitors the HPC.","{
+ ""summary"": ""The model predicts a remaining useful life of 38 cycles. The main drivers are the rising sensor values of Nc, Nf, and Ps30, which are outside the normal range for their operating conditions."",
+ ""likely_cause"": ""The rising sensor values of Nc, Nf, and Ps30 indicate that the HPC (high-pressure compressor) is degrading, which is consistent with the evidence from sensors Nc, Nf, and Ps30."",
+ ""recommended_actions"": [
+  {
+   ""action"": ""Perform an HPC module overhaul at shop visit"",
+   ""citations"": [
+    ""F7""
+   ]
+  }
+ ],
+ ""caveats"": ""There is a strong correlation between the rising sensor values and the remaining useful life, but the exact timing of failure cannot be precisely predicted.""
+}",,,,
+8,"[E1] The model predicts a remaining useful life of 14 cycles.
+[E2] Sensor T24 (total temperature at LPC outlet) is +2.7 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -29.8 cycles).
+[E3] Sensor Nc (physical core speed) is -1.5 std from this factory's normal level for its operating condition, falling over the last 30 cycles; it raises the predicted RUL (attribution +26.7 cycles).
+[E4] Sensor Ps30 (static pressure at HPC outlet) is +2.0 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -26.5 cycles).
+[F1] Fan degradation affects the Fan.
+[F2] HPC degradation affects the HPC.
+[F3] Fan degradation is addressed by: Fan blade inspection.
+[F4] Fan degradation is addressed by: Fan blade repair or replacement.
+[F5] HPC degradation is addressed by: HPC borescope inspection.
+[F6] HPC degradation is addressed by: On-wing compressor water wash.
+[F7] HPC degradation is addressed by: HPC module overhaul at shop visit.
+[F8] Fan degradation shows as T24 rising before failure (strength 0.68, corr -0.68 with RUL over 100 engines in FD003).
+[F9] Fan degradation shows as Nc rising before failure (strength 0.64, corr -0.64 with RUL over 100 engines in FD003).
+[F10] Fan degradation shows as Ps30 rising before failure (strength 0.81, corr -0.80 with RUL over 100 engines in FD003).
+[F11] Fan degradation shows as T50 rising before failure (strength 0.77, corr -0.77 with RUL over 100 engines in FD003).
+[F12] HPC degradation shows as T24 rising before failure (strength 0.68, corr -0.68 with RUL over 100 engines in FD003).
+[F13] HPC degradation shows as Nc rising before failure (strength 0.64, corr -0.64 with RUL over 100 engines in FD003).
+[F14] HPC degradation shows as Ps30 rising before failure (strength 0.81, corr -0.80 with RUL over 100 engines in FD003).
+[F15] HPC degradation shows as T50 rising before failure (strength 0.77, corr -0.77 with RUL over 100 engines in FD003).
+[F16] Sensor T24 (total temperature at LPC outlet) monitors the LPC.","{
+ ""summary"": ""The model predicts a remaining useful life of 14 cycles. [E1] Main drivers: Sensor T24 (total temperature at LPC outlet) is +2.7 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -29.8 cycles).; Sensor Nc (physical core speed) is -1.5 std from this factory's normal level for its operating condition, falling over the last 30 cycles; it raises the predicted RUL (attribution +26.7 cycles).; Sensor Ps30 (static pressure at HPC outlet) is +2.0 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -26.5 cycles). [E2][E3][E4]"",
+ ""likely_cause"": ""Fan degradation affects the Fan. [F1] HPC degradation affects the HPC. [F2] Fan degradation shows as T24 rising before failure (strength 0.68, corr -0.68 with RUL over 100 engines in FD003). [F8]"",
+ ""recommended_actions"": [
+  {
+   ""action"": ""Fan blade inspection"",
+   ""citations"": [
+    ""F3""
+   ]
+  },
+  {
+   ""action"": ""Fan blade repair or replacement"",
+   ""citations"": [
+    ""F4""
+   ]
+  },
+  {
+   ""action"": ""HPC borescope inspection"",
+   ""citations"": [
+    ""F5""
+   ]
+  },
+  {
+   ""action"": ""On-wing compressor water wash"",
+   ""citations"": [
+    ""F6""
+   ]
+  },
+  {
+   ""action"": ""HPC module overhaul at shop visit"",
+   ""citations"": [
+    ""F7""
+   ]
+  }
+ ],
+ ""caveats"": ""Template explanation; correlations mined from historical data are not proof of cause.""
+}",,,,
+9,"[E1] The model predicts a remaining useful life of 59 cycles.
+[E2] Sensor Ps30 (static pressure at HPC outlet) is +1.7 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -18.2 cycles).
+[E3] Sensor BPR (bypass ratio) is +1.6 std from this factory's normal level for its operating condition, falling over the last 30 cycles; it lowers the predicted RUL (attribution -14.6 cycles).
+[E4] Sensor T24 (total temperature at LPC outlet) is +1.1 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -10.0 cycles).
+[F1] Fan degradation affects the Fan.
+[F2] HPC degradation affects the HPC.
+[F3] Fan degradation is addressed by: Fan blade inspection.
+[F4] Fan degradation is addressed by: Fan blade repair or replacement.
+[F5] HPC degradation is addressed by: HPC borescope inspection.
+[F6] HPC degradation is addressed by: On-wing compressor water wash.
+[F7] HPC degradation is addressed by: HPC module overhaul at shop visit.
+[F8] Fan degradation shows as Ps30 rising before failure (strength 0.81, corr -0.80 with RUL over 100 engines in FD003).
+[F9] Fan degradation shows as T24 rising before failure (strength 0.68, corr -0.68 with RUL over 100 engines in FD003).
+[F10] Fan degradation shows as T50 rising before failure (strength 0.77, corr -0.77 with RUL over 100 engines in FD003).
+[F11] Fan degradation shows as htBleed rising before failure (strength 0.73, corr -0.73 with RUL over 100 engines in FD003).
+[F12] HPC degradation shows as Ps30 rising before failure (strength 0.81, corr -0.80 with RUL over 100 engines in FD003).
+[F13] HPC degradation shows as T24 rising before failure (strength 0.68, corr -0.68 with RUL over 100 engines in FD003).
+[F14] HPC degradation shows as T50 rising before failure (strength 0.77, corr -0.77 with RUL over 100 engines in FD003).
+[F15] HPC degradation shows as htBleed rising before failure (strength 0.73, corr -0.73 with RUL over 100 engines in FD003).
+[F16] Sensor Ps30 (static pressure at HPC outlet) monitors the HPC.","{
+ ""summary"": ""The model predicts a remaining useful life of 59 cycles. [E1] Main drivers: Sensor Ps30 (static pressure at HPC outlet) is +1.7 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -18.2 cycles).; Sensor BPR (bypass ratio) is +1.6 std from this factory's normal level for its operating condition, falling over the last 30 cycles; it lowers the predicted RUL (attribution -14.6 cycles).; Sensor T24 (total temperature at LPC outlet) is +1.1 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -10.0 cycles). [E2][E3][E4]"",
+ ""likely_cause"": ""Fan degradation affects the Fan. [F1] HPC degradation affects the HPC. [F2] Fan degradation shows as Ps30 rising before failure (strength 0.81, corr -0.80 with RUL over 100 engines in FD003). [F8]"",
+ ""recommended_actions"": [
+  {
+   ""action"": ""Fan blade inspection"",
+   ""citations"": [
+    ""F3""
+   ]
+  },
+  {
+   ""action"": ""Fan blade repair or replacement"",
+   ""citations"": [
+    ""F4""
+   ]
+  },
+  {
+   ""action"": ""HPC borescope inspection"",
+   ""citations"": [
+    ""F5""
+   ]
+  },
+  {
+   ""action"": ""On-wing compressor water wash"",
+   ""citations"": [
+    ""F6""
+   ]
+  },
+  {
+   ""action"": ""HPC module overhaul at shop visit"",
+   ""citations"": [
+    ""F7""
+   ]
+  }
+ ],
+ ""caveats"": ""Template explanation; correlations mined from historical data are not proof of cause.""
+}",,,,
+10,"[E1] The model predicts a remaining useful life of 44 cycles.
+[E2] Sensor T24 (total temperature at LPC outlet) is +0.8 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -18.9 cycles).
+[E3] Sensor BPR (bypass ratio) is +0.6 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -17.9 cycles).
+[E4] Sensor Ps30 (static pressure at HPC outlet) is +0.3 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -17.2 cycles).
+[F1] Fan degradation affects the Fan.
+[F2] HPC degradation affects the HPC.
+[F3] Fan degradation is addressed by: Fan blade inspection.
+[F4] Fan degradation is addressed by: Fan blade repair or replacement.
+[F5] HPC degradation is addressed by: HPC borescope inspection.
+[F6] HPC degradation is addressed by: On-wing compressor water wash.
+[F7] HPC degradation is addressed by: HPC module overhaul at shop visit.
+[F8] Fan degradation shows as T24 rising before failure (strength 0.68, corr -0.68 with RUL over 100 engines in FD003).
+[F9] Fan degradation shows as Ps30 rising before failure (strength 0.81, corr -0.80 with RUL over 100 engines in FD003).
+[F10] Fan degradation shows as T50 rising before failure (strength 0.77, corr -0.77 with RUL over 100 engines in FD003).
+[F11] Fan degradation shows as htBleed rising before failure (strength 0.73, corr -0.73 with RUL over 100 engines in FD003).
+[F12] HPC degradation shows as T24 rising before failure (strength 0.68, corr -0.68 with RUL over 100 engines in FD003).
+[F13] HPC degradation shows as Ps30 rising before failure (strength 0.81, corr -0.80 with RUL over 100 engines in FD003).
+[F14] HPC degradation shows as T50 rising before failure (strength 0.77, corr -0.77 with RUL over 100 engines in FD003).
+[F15] HPC degradation shows as htBleed rising before failure (strength 0.73, corr -0.73 with RUL over 100 engines in FD003).
+[F16] Sensor T24 (total temperature at LPC outlet) monitors the LPC.","{
+ ""summary"": ""The model predicts a remaining useful life of 44 cycles for engine 58 at factory FD003. The main drivers are the rising values of sensors T24, BPR, and Ps30, which are outside their normal range and are contributing to reducing the predicted RUL by a total of 54.0 cycles."",
+ ""likely_cause"": ""The rising values of sensors T24, BPR, and Ps30 indicate potential issues with the engine's high-pressure and low-pressure stages, which could lead to a failure."",
+ ""recommended_actions"": [
+  {
+   ""action"": ""Inspect and clean the high-pressure and low-pressure stages of the engine"",
+   ""citations"": [
+    ""E2"",
+    ""E3"",
+    ""E4""
+   ]
+  }
+ ],
+ ""caveats"": ""There is some uncertainty in the model's prediction and the exact cause of the failure may not be definitively determined.""
+}",,,,
+11,"[E1] The model predicts a remaining useful life of 41 cycles.
+[E2] Sensor Ps30 (static pressure at HPC outlet) is -0.0 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -31.8 cycles).
+[E3] Sensor T50 (total temperature at LPT outlet) is +0.7 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -20.9 cycles).
+[E4] Sensor BPR (bypass ratio) is +0.6 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -14.3 cycles).
+[F1] HPC degradation affects the HPC.
+[F2] HPC degradation is addressed by: HPC borescope inspection.
+[F3] HPC degradation is addressed by: On-wing compressor water wash.
+[F4] HPC degradation is addressed by: HPC module overhaul at shop visit.
+[F5] HPC degradation shows as Ps30 rising before failure (strength 0.77, corr -0.77 with RUL over 260 engines in FD002).
+[F6] HPC degradation shows as T50 rising before failure (strength 0.74, corr -0.74 with RUL over 260 engines in FD002).
+[F7] HPC degradation shows as BPR rising before failure (strength 0.72, corr -0.72 with RUL over 260 engines in FD002).
+[F8] HPC degradation shows as htBleed rising before failure (strength 0.65, corr -0.65 with RUL over 260 engines in FD002).
+[F9] Sensor Ps30 (static pressure at HPC outlet) monitors the HPC.
+[F10] Sensor T50 (total temperature at LPT outlet) monitors the LPT.
+[F11] Sensor BPR (bypass ratio) monitors the Fan.
+[F12] Action 'HPC borescope inspection' acts on the HPC.
+[F13] Action 'On-wing compressor water wash' acts on the HPC.
+[F14] Action 'HPC module overhaul at shop visit' acts on the HPC.","{
+ ""summary"": ""The model predicts a remaining useful life of 41 cycles. [E1] Main drivers: Sensor Ps30 (static pressure at HPC outlet) is -0.0 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -31.8 cycles).; Sensor T50 (total temperature at LPT outlet) is +0.7 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -20.9 cycles).; Sensor BPR (bypass ratio) is +0.6 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -14.3 cycles). [E2][E3][E4]"",
+ ""likely_cause"": ""HPC degradation affects the HPC. [F1] HPC degradation shows as Ps30 rising before failure (strength 0.77, corr -0.77 with RUL over 260 engines in FD002). [F5]"",
+ ""recommended_actions"": [
+  {
+   ""action"": ""HPC borescope inspection"",
+   ""citations"": [
+    ""F2""
+   ]
+  },
+  {
+   ""action"": ""On-wing compressor water wash"",
+   ""citations"": [
+    ""F3""
+   ]
+  },
+  {
+   ""action"": ""HPC module overhaul at shop visit"",
+   ""citations"": [
+    ""F4""
+   ]
+  }
+ ],
+ ""caveats"": ""Template explanation; correlations mined from historical data are not proof of cause.""
+}",,,,
+12,"[E1] The model predicts a remaining useful life of 36 cycles.
+[E2] Sensor Nc (physical core speed) is +1.4 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -31.8 cycles).
+[E3] Sensor NRc (corrected core speed) is +1.8 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -13.9 cycles).
+[E4] Sensor Ps30 (static pressure at HPC outlet) is +0.4 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -13.0 cycles).
+[F1] Fan degradation affects the Fan.
+[F2] HPC degradation affects the HPC.
+[F3] Fan degradation is addressed by: Fan blade inspection.
+[F4] Fan degradation is addressed by: Fan blade repair or replacement.
+[F5] HPC degradation is addressed by: HPC borescope inspection.
+[F6] HPC degradation is addressed by: On-wing compressor water wash.
+[F7] HPC degradation is addressed by: HPC module overhaul at shop visit.
+[F8] Fan degradation shows as Nc rising before failure (strength 0.62, corr -0.62 with RUL over 249 engines in FD004).
+[F9] Fan degradation shows as NRc rising before failure (strength 0.55, corr -0.55 with RUL over 249 engines in FD004).
+[F10] Fan degradation shows as Ps30 rising before failure (strength 0.76, corr -0.76 with RUL over 249 engines in FD004).
+[F11] Fan degradation shows as T50 rising before failure (strength 0.72, corr -0.72 with RUL over 249 engines in FD004).
+[F12] HPC degradation shows as Nc rising before failure (strength 0.62, corr -0.62 with RUL over 249 engines in FD004).
+[F13] HPC degradation shows as NRc rising before failure (strength 0.55, corr -0.55 with RUL over 249 engines in FD004).
+[F14] HPC degradation shows as Ps30 rising before failure (strength 0.76, corr -0.76 with RUL over 249 engines in FD004).
+[F15] HPC degradation shows as T50 rising before failure (strength 0.72, corr -0.72 with RUL over 249 engines in FD004).
+[F16] Sensor Nc (physical core speed) monitors the HPC.","{
+ ""summary"": ""The model predicts a remaining useful life of 36 cycles. [E1] Main drivers: Sensor Nc (physical core speed) is +1.4 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -31.8 cycles).; Sensor NRc (corrected core speed) is +1.8 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -13.9 cycles).; Sensor Ps30 (static pressure at HPC outlet) is +0.4 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -13.0 cycles). [E2][E3][E4]"",
+ ""likely_cause"": ""Fan degradation affects the Fan. [F1] HPC degradation affects the HPC. [F2] Fan degradation shows as Nc rising before failure (strength 0.62, corr -0.62 with RUL over 249 engines in FD004). [F8]"",
+ ""recommended_actions"": [
+  {
+   ""action"": ""Fan blade inspection"",
+   ""citations"": [
+    ""F3""
+   ]
+  },
+  {
+   ""action"": ""Fan blade repair or replacement"",
+   ""citations"": [
+    ""F4""
+   ]
+  },
+  {
+   ""action"": ""HPC borescope inspection"",
+   ""citations"": [
+    ""F5""
+   ]
+  },
+  {
+   ""action"": ""On-wing compressor water wash"",
+   ""citations"": [
+    ""F6""
+   ]
+  },
+  {
+   ""action"": ""HPC module overhaul at shop visit"",
+   ""citations"": [
+    ""F7""
+   ]
+  }
+ ],
+ ""caveats"": ""Template explanation; correlations mined from historical data are not proof of cause.""
+}",,,,
+13,"[E1] The model predicts a remaining useful life of 23 cycles.
+[E2] Sensor Ps30 (static pressure at HPC outlet) is +1.5 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -20.2 cycles).
+[E3] Sensor T24 (total temperature at LPC outlet) is +0.5 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -20.0 cycles).
+[E4] Sensor T50 (total temperature at LPT outlet) is +1.1 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -16.0 cycles).
+[F1] HPC degradation affects the HPC.
+[F2] HPC degradation is addressed by: HPC borescope inspection.
+[F3] HPC degradation is addressed by: On-wing compressor water wash.
+[F4] HPC degradation is addressed by: HPC module overhaul at shop visit.
+[F5] HPC degradation shows as Ps30 rising before failure (strength 0.78, corr -0.78 with RUL over 100 engines in FD001).
+[F6] HPC degradation shows as T24 rising before failure (strength 0.68, corr -0.68 with RUL over 100 engines in FD001).
+[F7] HPC degradation shows as T50 rising before failure (strength 0.76, corr -0.76 with RUL over 100 engines in FD001).
+[F8] HPC degradation shows as phi falling before failure (strength 0.75, corr +0.75 with RUL over 100 engines in FD001).
+[F9] Sensor Ps30 (static pressure at HPC outlet) monitors the HPC.
+[F10] Sensor T24 (total temperature at LPC outlet) monitors the LPC.
+[F11] Sensor T50 (total temperature at LPT outlet) monitors the LPT.
+[F12] Action 'HPC borescope inspection' acts on the HPC.
+[F13] Action 'On-wing compressor water wash' acts on the HPC.
+[F14] Action 'HPC module overhaul at shop visit' acts on the HPC.","{
+ ""summary"": ""The model predicts a remaining useful life of 23 cycles for engine 36 at factory FD001. The main drivers are the rising values of sensors Ps30, T24, and T50, which are outside their normal range and have contributed to reducing the predicted RUL by 46.2 cycles."",
+ ""likely_cause"": ""The rising values of sensors Ps30, T24, and T50 indicate potential issues with the engine's high-pressure and low-pressure turbines, which could lead to a failure."",
+ ""recommended_actions"": [
+  {
+   ""action"": ""Inspect and clean the high-pressure and low-pressure turbines"",
+   ""citations"": [
+    ""E2"",
+    ""E3"",
+    ""E4""
+   ]
+  }
+ ],
+ ""caveats"": ""There is uncertainty in the model's prediction and the actual failure may occur sooner or later.""
+}",,,,
+14,"[E1] The model predicts a remaining useful life of 12 cycles.
+[E2] Sensor Nc (physical core speed) is +2.6 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -33.1 cycles).
+[E3] Sensor Ps30 (static pressure at HPC outlet) is +1.4 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -17.9 cycles).
+[E4] Sensor T50 (total temperature at LPT outlet) is +2.3 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -17.7 cycles).
+[F1] Fan degradation affects the Fan.
+[F2] HPC degradation affects the HPC.
+[F3] Fan degradation is addressed by: Fan blade inspection.
+[F4] Fan degradation is addressed by: Fan blade repair or replacement.
+[F5] HPC degradation is addressed by: HPC borescope inspection.
+[F6] HPC degradation is addressed by: On-wing compressor water wash.
+[F7] HPC degradation is addressed by: HPC module overhaul at shop visit.
+[F8] Fan degradation shows as Nc rising before failure (strength 0.64, corr -0.64 with RUL over 100 engines in FD003).
+[F9] Fan degradation shows as Ps30 rising before failure (strength 0.81, corr -0.80 with RUL over 100 engines in FD003).
+[F10] Fan degradation shows as T50 rising before failure (strength 0.77, corr -0.77 with RUL over 100 engines in FD003).
+[F11] Fan degradation shows as htBleed rising before failure (strength 0.73, corr -0.73 with RUL over 100 engines in FD003).
+[F12] HPC degradation shows as Nc rising before failure (strength 0.64, corr -0.64 with RUL over 100 engines in FD003).
+[F13] HPC degradation shows as Ps30 rising before failure (strength 0.81, corr -0.80 with RUL over 100 engines in FD003).
+[F14] HPC degradation shows as T50 rising before failure (strength 0.77, corr -0.77 with RUL over 100 engines in FD003).
+[F15] HPC degradation shows as htBleed rising before failure (strength 0.73, corr -0.73 with RUL over 100 engines in FD003).
+[F16] Sensor Nc (physical core speed) monitors the HPC.","{
+ ""summary"": ""The model predicts a remaining useful life of 12 cycles. [E1] Main drivers: Sensor Nc (physical core speed) is +2.6 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -33.1 cycles).; Sensor Ps30 (static pressure at HPC outlet) is +1.4 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -17.9 cycles).; Sensor T50 (total temperature at LPT outlet) is +2.3 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -17.7 cycles). [E2][E3][E4]"",
+ ""likely_cause"": ""Fan degradation affects the Fan. [F1] HPC degradation affects the HPC. [F2] Fan degradation shows as Nc rising before failure (strength 0.64, corr -0.64 with RUL over 100 engines in FD003). [F8]"",
+ ""recommended_actions"": [
+  {
+   ""action"": ""Fan blade inspection"",
+   ""citations"": [
+    ""F3""
+   ]
+  },
+  {
+   ""action"": ""Fan blade repair or replacement"",
+   ""citations"": [
+    ""F4""
+   ]
+  },
+  {
+   ""action"": ""HPC borescope inspection"",
+   ""citations"": [
+    ""F5""
+   ]
+  },
+  {
+   ""action"": ""On-wing compressor water wash"",
+   ""citations"": [
+    ""F6""
+   ]
+  },
+  {
+   ""action"": ""HPC module overhaul at shop visit"",
+   ""citations"": [
+    ""F7""
+   ]
+  }
+ ],
+ ""caveats"": ""Template explanation; correlations mined from historical data are not proof of cause.""
+}",,,,
+15,"[E1] The model predicts a remaining useful life of 10 cycles.
+[E2] Sensor BPR (bypass ratio) is +1.9 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -22.7 cycles).
+[E3] Sensor T50 (total temperature at LPT outlet) is +2.2 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -20.4 cycles).
+[E4] Sensor Ps30 (static pressure at HPC outlet) is +2.1 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -17.7 cycles).
+[F1] HPC degradation affects the HPC.
+[F2] HPC degradation is addressed by: HPC borescope inspection.
+[F3] HPC degradation is addressed by: On-wing compressor water wash.
+[F4] HPC degradation is addressed by: HPC module overhaul at shop visit.
+[F5] HPC degradation shows as BPR rising before failure (strength 0.72, corr -0.72 with RUL over 100 engines in FD001).
+[F6] HPC degradation shows as T50 rising before failure (strength 0.76, corr -0.76 with RUL over 100 engines in FD001).
+[F7] HPC degradation shows as Ps30 rising before failure (strength 0.78, corr -0.78 with RUL over 100 engines in FD001).
+[F8] HPC degradation shows as phi falling before failure (strength 0.75, corr +0.75 with RUL over 100 engines in FD001).
+[F9] Sensor BPR (bypass ratio) monitors the Fan.
+[F10] Sensor T50 (total temperature at LPT outlet) monitors the LPT.
+[F11] Sensor Ps30 (static pressure at HPC outlet) monitors the HPC.
+[F12] Action 'HPC borescope inspection' acts on the HPC.
+[F13] Action 'On-wing compressor water wash' acts on the HPC.
+[F14] Action 'HPC module overhaul at shop visit' acts on the HPC.","{
+ ""summary"": ""The model predicts a remaining useful life of 10 cycles. The main drivers are the sensors T50 and Ps30, which are both +2.2 standard deviations from the normal level for their operating condition, rising over the last 30 cycles."",
+ ""likely_cause"": ""The rising total temperature at the LPT outlet (sensor T50) and the rising static pressure at the HPC outlet (sensor Ps30) are contributing to the engine's reduced remaining useful life."",
+ ""recommended_actions"": [
+  {
+   ""action"": ""Perform an HPC module overhaul at shop visit"",
+   ""citations"": [
+    ""F4"",
+    ""F8""
+   ]
+  }
+ ],
+ ""caveats"": ""There is uncertainty in the exact timing of the failure, but the current RUL prediction suggests immediate action is warranted.""
+}",,,,
+16,"[E1] The model predicts a remaining useful life of 59 cycles.
+[E2] Sensor Nc (physical core speed) is +0.8 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -21.1 cycles).
+[E3] Sensor Ps30 (static pressure at HPC outlet) is -0.3 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -10.8 cycles).
+[E4] Sensor NRf (corrected fan speed) is +1.1 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -8.5 cycles).
+[F1] Fan degradation affects the Fan.
+[F2] HPC degradation affects the HPC.
+[F3] Fan degradation is addressed by: Fan blade inspection.
+[F4] Fan degradation is addressed by: Fan blade repair or replacement.
+[F5] HPC degradation is addressed by: HPC borescope inspection.
+[F6] HPC degradation is addressed by: On-wing compressor water wash.
+[F7] HPC degradation is addressed by: HPC module overhaul at shop visit.
+[F8] Fan degradation shows as Nc rising before failure (strength 0.62, corr -0.62 with RUL over 249 engines in FD004).
+[F9] Fan degradation shows as Ps30 rising before failure (strength 0.76, corr -0.76 with RUL over 249 engines in FD004).
+[F10] Fan degradation shows as NRf rising before failure (strength 0.57, corr -0.57 with RUL over 249 engines in FD004).
+[F11] Fan degradation shows as T50 rising before failure (strength 0.72, corr -0.72 with RUL over 249 engines in FD004).
+[F12] HPC degradation shows as Nc rising before failure (strength 0.62, corr -0.62 with RUL over 249 engines in FD004).
+[F13] HPC degradation shows as Ps30 rising before failure (strength 0.76, corr -0.76 with RUL over 249 engines in FD004).
+[F14] HPC degradation shows as NRf rising before failure (strength 0.57, corr -0.57 with RUL over 249 engines in FD004).
+[F15] HPC degradation shows as T50 rising before failure (strength 0.72, corr -0.72 with RUL over 249 engines in FD004).
+[F16] Sensor Nc (physical core speed) monitors the HPC.","{
+ ""summary"": ""The model predicts a remaining useful life of 59 cycles. The main drivers are the rising Nc, Ps30, and NRf sensors, which are outside their normal range and are associated with fan and HPC degradation."",
+ ""likely_cause"": ""The rising Nc, Ps30, and NRf sensors indicate that the engine's fan and HPC are degrading, which is expected to lead to a reduction in the remaining useful life of the engine."",
+ ""recommended_actions"": [
+  {
+   ""action"": ""Inspect or repair the fan blades [F2][F3][F4]"",
+   ""citations"": [
+    ""F1""
+   ]
+  }
+ ],
+ ""caveats"": ""The current degradation levels suggest that immediate action is necessary to prevent a failure, but the exact timing and type of maintenance should be determined based on the specific degradation patterns.""
+}",,,,
+17,"[E1] The model predicts a remaining useful life of 26 cycles.
+[E2] Sensor Nc (physical core speed) is +1.8 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -25.7 cycles).
+[E3] Sensor T24 (total temperature at LPC outlet) is +1.6 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -19.7 cycles).
+[E4] Sensor BPR (bypass ratio) is +1.0 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -11.5 cycles).
+[F1] HPC degradation affects the HPC.
+[F2] HPC degradation is addressed by: HPC borescope inspection.
+[F3] HPC degradation is addressed by: On-wing compressor water wash.
+[F4] HPC degradation is addressed by: HPC module overhaul at shop visit.
+[F5] HPC degradation shows as Nc rising before failure (strength 0.42, corr -0.42 with RUL over 260 engines in FD002).
+[F6] HPC degradation shows as T24 rising before failure (strength 0.63, corr -0.63 with RUL over 260 engines in FD002).
+[F7] HPC degradation shows as BPR rising before failure (strength 0.72, corr -0.72 with RUL over 260 engines in FD002).
+[F8] HPC degradation shows as Ps30 rising before failure (strength 0.77, corr -0.77 with RUL over 260 engines in FD002).
+[F9] Sensor Nc (physical core speed) monitors the HPC.
+[F10] Sensor Nc (physical core speed) monitors the HPT.
+[F11] Sensor T24 (total temperature at LPC outlet) monitors the LPC.
+[F12] Sensor BPR (bypass ratio) monitors the Fan.
+[F13] Action 'HPC borescope inspection' acts on the HPC.
+[F14] Action 'On-wing compressor water wash' acts on the HPC.
+[F15] Action 'HPC module overhaul at shop visit' acts on the HPC.","{
+ ""summary"": ""The model predicts a remaining useful life of 26 cycles. [E1] Main drivers: Sensor Nc (physical core speed) is +1.8 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -25.7 cycles).; Sensor T24 (total temperature at LPC outlet) is +1.6 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -19.7 cycles).; Sensor BPR (bypass ratio) is +1.0 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -11.5 cycles). [E2][E3][E4]"",
+ ""likely_cause"": ""HPC degradation affects the HPC. [F1] HPC degradation shows as Nc rising before failure (strength 0.42, corr -0.42 with RUL over 260 engines in FD002). [F5]"",
+ ""recommended_actions"": [
+  {
+   ""action"": ""HPC borescope inspection"",
+   ""citations"": [
+    ""F2""
+   ]
+  },
+  {
+   ""action"": ""On-wing compressor water wash"",
+   ""citations"": [
+    ""F3""
+   ]
+  },
+  {
+   ""action"": ""HPC module overhaul at shop visit"",
+   ""citations"": [
+    ""F4""
+   ]
+  }
+ ],
+ ""caveats"": ""Template explanation; correlations mined from historical data are not proof of cause.""
+}",,,,
+18,"[E1] The model predicts a remaining useful life of 28 cycles.
+[E2] Sensor Ps30 (static pressure at HPC outlet) is +1.2 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -25.5 cycles).
+[E3] Sensor T24 (total temperature at LPC outlet) is +1.2 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -19.6 cycles).
+[E4] Sensor BPR (bypass ratio) is +1.4 std from this factory's normal level for its operating condition, falling over the last 30 cycles; it lowers the predicted RUL (attribution -18.2 cycles).
+[F1] Fan degradation affects the Fan.
+[F2] HPC degradation affects the HPC.
+[F3] Fan degradation is addressed by: Fan blade inspection.
+[F4] Fan degradation is addressed by: Fan blade repair or replacement.
+[F5] HPC degradation is addressed by: HPC borescope inspection.
+[F6] HPC degradation is addressed by: On-wing compressor water wash.
+[F7] HPC degradation is addressed by: HPC module overhaul at shop visit.
+[F8] Fan degradation shows as Ps30 rising before failure (strength 0.81, corr -0.80 with RUL over 100 engines in FD003).
+[F9] Fan degradation shows as T24 rising before failure (strength 0.68, corr -0.68 with RUL over 100 engines in FD003).
+[F10] Fan degradation shows as T50 rising before failure (strength 0.77, corr -0.77 with RUL over 100 engines in FD003).
+[F11] Fan degradation shows as htBleed rising before failure (strength 0.73, corr -0.73 with RUL over 100 engines in FD003).
+[F12] HPC degradation shows as Ps30 rising before failure (strength 0.81, corr -0.80 with RUL over 100 engines in FD003).
+[F13] HPC degradation shows as T24 rising before failure (strength 0.68, corr -0.68 with RUL over 100 engines in FD003).
+[F14] HPC degradation shows as T50 rising before failure (strength 0.77, corr -0.77 with RUL over 100 engines in FD003).
+[F15] HPC degradation shows as htBleed rising before failure (strength 0.73, corr -0.73 with RUL over 100 engines in FD003).
+[F16] Sensor Ps30 (static pressure at HPC outlet) monitors the HPC.","{
+ ""summary"": ""The model predicts a remaining useful life of 28 cycles. The main drivers are Ps30 and T24, both rising over the last 30 cycles."",
+ ""likely_cause"": ""The rising Ps30 and T24 sensors indicate HPC degradation, which is the primary cause of the low remaining useful life."",
+ ""recommended_actions"": [
+  {
+   ""action"": ""Perform an HPC borescope inspection"",
+   ""citations"": [
+    ""F5""
+   ]
+  }
+ ],
+ ""caveats"": ""There is uncertainty about the exact cause, but HPC degradation is the most likely explanation based on the evidence.""
+}",,,,
+19,"[E1] The model predicts a remaining useful life of 13 cycles.
+[E2] Sensor T24 (total temperature at LPC outlet) is +2.7 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -20.1 cycles).
+[E3] Sensor BPR (bypass ratio) is +1.7 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -19.1 cycles).
+[E4] Sensor Nc (physical core speed) is +1.2 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -16.1 cycles).
+[F1] HPC degradation affects the HPC.
+[F2] HPC degradation is addressed by: HPC borescope inspection.
+[F3] HPC degradation is addressed by: On-wing compressor water wash.
+[F4] HPC degradation is addressed by: HPC module overhaul at shop visit.
+[F5] HPC degradation shows as T24 rising before failure (strength 0.63, corr -0.63 with RUL over 260 engines in FD002).
+[F6] HPC degradation shows as BPR rising before failure (strength 0.72, corr -0.72 with RUL over 260 engines in FD002).
+[F7] HPC degradation shows as Nc rising before failure (strength 0.42, corr -0.42 with RUL over 260 engines in FD002).
+[F8] HPC degradation shows as Ps30 rising before failure (strength 0.77, corr -0.77 with RUL over 260 engines in FD002).
+[F9] Sensor T24 (total temperature at LPC outlet) monitors the LPC.
+[F10] Sensor BPR (bypass ratio) monitors the Fan.
+[F11] Sensor Nc (physical core speed) monitors the HPC.
+[F12] Sensor Nc (physical core speed) monitors the HPT.
+[F13] Action 'HPC borescope inspection' acts on the HPC.
+[F14] Action 'On-wing compressor water wash' acts on the HPC.
+[F15] Action 'HPC module overhaul at shop visit' acts on the HPC.","{
+ ""summary"": ""The model predicts a remaining useful life of 13 cycles for engine 80 at factory FD002. The main drivers are the rising values of sensors T24, BPR, and Nc, which are outside their normal ranges and have contributed to reducing the predicted RUL by 55.3 cycles."",
+ ""likely_cause"": ""The rising values of sensors T24, BPR, and Nc indicate potential issues with the engine's bypass system and core speed, which could lead to a failure."",
+ ""recommended_actions"": [
+  {
+   ""action"": ""Inspect and clean the bypass system and core speed components to ensure they are functioning correctly."",
+   ""citations"": [
+    ""E2"",
+    ""E3"",
+    ""E4""
+   ]
+  }
+ ],
+ ""caveats"": ""There is some uncertainty in the model's prediction and the exact cause of the issue may not be definitively determined.""
+}",,,,
+20,"[E1] The model predicts a remaining useful life of 14 cycles.
+[E2] Sensor T24 (total temperature at LPC outlet) is +2.7 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -29.8 cycles).
+[E3] Sensor Nc (physical core speed) is -1.5 std from this factory's normal level for its operating condition, falling over the last 30 cycles; it raises the predicted RUL (attribution +26.7 cycles).
+[E4] Sensor Ps30 (static pressure at HPC outlet) is +2.0 std from this factory's normal level for its operating condition, rising over the last 30 cycles; it lowers the predicted RUL (attribution -26.5 cycles).
+[F1] Fan degradation affects the Fan.
+[F2] HPC degradation affects the HPC.
+[F3] Fan degradation is addressed by: Fan blade inspection.
+[F4] Fan degradation is addressed by: Fan blade repair or replacement.
+[F5] HPC degradation is addressed by: HPC borescope inspection.
+[F6] HPC degradation is addressed by: On-wing compressor water wash.
+[F7] HPC degradation is addressed by: HPC module overhaul at shop visit.
+[F8] Fan degradation shows as T24 rising before failure (strength 0.68, corr -0.68 with RUL over 100 engines in FD003).
+[F9] Fan degradation shows as Nc rising before failure (strength 0.64, corr -0.64 with RUL over 100 engines in FD003).
+[F10] Fan degradation shows as Ps30 rising before failure (strength 0.81, corr -0.80 with RUL over 100 engines in FD003).
+[F11] Fan degradation shows as T50 rising before failure (strength 0.77, corr -0.77 with RUL over 100 engines in FD003).
+[F12] HPC degradation shows as T24 rising before failure (strength 0.68, corr -0.68 with RUL over 100 engines in FD003).
+[F13] HPC degradation shows as Nc rising before failure (strength 0.64, corr -0.64 with RUL over 100 engines in FD003).
+[F14] HPC degradation shows as Ps30 rising before failure (strength 0.81, corr -0.80 with RUL over 100 engines in FD003).
+[F15] HPC degradation shows as T50 rising before failure (strength 0.77, corr -0.77 with RUL over 100 engines in FD003).
+[F16] Sensor T24 (total temperature at LPC outlet) monitors the LPC.","{
+ ""summary"": ""The model predicts a remaining useful life of 14 cycles. The main drivers are the rising T24 sensor and the falling Nc sensor."",
+ ""likely_cause"": ""The rising T24 sensor and the falling Nc sensor are deviating from their normal levels, which are linked to fan and HPC degradation, respectively."",
+ ""recommended_actions"": [
+  {
+   ""action"": ""Inspect or repair the fan"",
+   ""citations"": [
+    ""F8"",
+    ""F9""
+   ]
+  }
+ ],
+ ""caveats"": ""The current model does not provide specific recommendations for HPC degradation, but the rising Ps30 sensor suggests monitoring the HPC.""
+}",,,,

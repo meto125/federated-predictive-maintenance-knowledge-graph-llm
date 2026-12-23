@@ -1,0 +1,821 @@
+{
+  "method": "fedavg",
+  "seed": 2,
+  "train_config": {
+    "rounds": 30,
+    "local_epochs": 1,
+    "batch_size": 256,
+    "lr": 0.001,
+    "strategy": "fedavg",
+    "mu": 0.0,
+    "finetune_epochs": 0,
+    "client_fraction": 1.0,
+    "dp_noise_multiplier": 0.1,
+    "dp_clip": 1.0,
+    "dp_delta": 1e-05,
+    "secure_aggregation": true
+  },
+  "best_round": 30,
+  "epsilon": 1765.1996920636436,
+  "n_params": 55873,
+  "total_mb": 160.91424,
+  "history": [
+    {
+      "round": 1,
+      "train_loss": 0.46735912741141034,
+      "val_loss": 0.6929905718597985,
+      "update_norm_median": 2.929752350529403,
+      "clipped_fraction": 1.0,
+      "cumulative_mb": 5.363808
+    },
+    {
+      "round": 2,
+      "train_loss": 0.26377677359464075,
+      "val_loss": 0.5499660968460642,
+      "update_norm_median": 3.139892732975581,
+      "clipped_fraction": 1.0,
+      "cumulative_mb": 10.727616
+    },
+    {
+      "round": 3,
+      "train_loss": 0.12766921995539052,
+      "val_loss": 0.2503562246476334,
+      "update_norm_median": 2.3822992988602043,
+      "clipped_fraction": 1.0,
+      "cumulative_mb": 16.091424
+    },
+    {
+      "round": 4,
+      "train_loss": 0.0509585894319663,
+      "val_loss": 0.09410690039934183,
+      "update_norm_median": 1.4415091949851653,
+      "clipped_fraction": 1.0,
+      "cumulative_mb": 21.455232
+    },
+    {
+      "round": 5,
+      "train_loss": 0.03020288478800919,
+      "val_loss": 0.04413877403818777,
+      "update_norm_median": 1.1029288508374147,
+      "clipped_fraction": 0.5833333333333334,
+      "cumulative_mb": 26.81904
+    },
+    {
+      "round": 6,
+      "train_loss": 0.024042629103011616,
+      "val_loss": 0.034479942297243715,
+      "update_norm_median": 0.9247421956408299,
+      "clipped_fraction": 0.4166666666666667,
+      "cumulative_mb": 32.182848
+    },
+    {
+      "round": 7,
+      "train_loss": 0.022823275353390873,
+      "val_loss": 0.03264160679533123,
+      "update_norm_median": 0.8240656954438025,
+      "clipped_fraction": 0.4166666666666667,
+      "cumulative_mb": 37.546656
+    },
+    {
+      "round": 8,
+      "train_loss": 0.02219736424771189,
+      "val_loss": 0.032801104624065526,
+      "update_norm_median": 0.8613716041450235,
+      "clipped_fraction": 0.4166666666666667,
+      "cumulative_mb": 42.910464
+    },
+    {
+      "round": 9,
+      "train_loss": 0.02210575138722782,
+      "val_loss": 0.029207491594161653,
+      "update_norm_median": 0.7937772555380939,
+      "clipped_fraction": 0.4166666666666667,
+      "cumulative_mb": 48.274272
+    },
+    {
+      "round": 10,
+      "train_loss": 0.021080839415140773,
+      "val_loss": 0.029835414051924983,
+      "update_norm_median": 0.7796251811303894,
+      "clipped_fraction": 0.4166666666666667,
+      "cumulative_mb": 53.63808
+    },
+    {
+      "round": 11,
+      "train_loss": 0.02002025012321157,
+      "val_loss": 0.028148844661474152,
+      "update_norm_median": 0.8479402784744028,
+      "clipped_fraction": 0.4166666666666667,
+      "cumulative_mb": 59.001888
+    },
+    {
+      "round": 12,
+      "train_loss": 0.01910794377763155,
+      "val_loss": 0.026981776257129428,
+      "update_norm_median": 0.8859088800706926,
+      "clipped_fraction": 0.3333333333333333,
+      "cumulative_mb": 64.365696
+    },
+    {
+      "round": 13,
+      "train_loss": 0.01826469273541326,
+      "val_loss": 0.025613517429961208,
+      "update_norm_median": 0.9469109007996158,
+      "clipped_fraction": 0.5,
+      "cumulative_mb": 69.729504
+    },
+    {
+      "round": 14,
+      "train_loss": 0.017905512549716847,
+      "val_loss": 0.024624638470171125,
+      "update_norm_median": 0.8806073359812585,
+      "clipped_fraction": 0.25,
+      "cumulative_mb": 75.093312
+    },
+    {
+      "round": 15,
+      "train_loss": 0.017669094364725964,
+      "val_loss": 0.023703528497281395,
+      "update_norm_median": 0.8315517576368046,
+      "clipped_fraction": 0.08333333333333333,
+      "cumulative_mb": 80.45712
+    },
+    {
+      "round": 16,
+      "train_loss": 0.01696728459684601,
+      "val_loss": 0.024029513344559248,
+      "update_norm_median": 0.8302139262996215,
+      "clipped_fraction": 0.08333333333333333,
+      "cumulative_mb": 85.820928
+    },
+    {
+      "round": 17,
+      "train_loss": 0.01672471842464406,
+      "val_loss": 0.02659687422018752,
+      "update_norm_median": 0.8249781648709307,
+      "clipped_fraction": 0.0,
+      "cumulative_mb": 91.184736
+    },
+    {
+      "round": 18,
+      "train_loss": 0.016259303400250304,
+      "val_loss": 0.024720184803185805,
+      "update_norm_median": 0.7974777789072225,
+      "clipped_fraction": 0.0,
+      "cumulative_mb": 96.548544
+    },
+    {
+      "round": 19,
+      "train_loss": 0.016059246048080986,
+      "val_loss": 0.02442185032027712,
+      "update_norm_median": 0.862190819002528,
+      "clipped_fraction": 0.08333333333333333,
+      "cumulative_mb": 101.912352
+    },
+    {
+      "round": 20,
+      "train_loss": 0.016017898291345253,
+      "val_loss": 0.02260500383796933,
+      "update_norm_median": 0.8465202350319045,
+      "clipped_fraction": 0.0,
+      "cumulative_mb": 107.27616
+    },
+    {
+      "round": 21,
+      "train_loss": 0.016125560824754873,
+      "val_loss": 0.03737583078005017,
+      "update_norm_median": 0.7901706878088486,
+      "clipped_fraction": 0.08333333333333333,
+      "cumulative_mb": 112.639968
+    },
+    {
+      "round": 22,
+      "train_loss": 0.01680695745607065,
+      "val_loss": 0.025358173233664093,
+      "update_norm_median": 0.8843095490982005,
+      "clipped_fraction": 0.25,
+      "cumulative_mb": 118.003776
+    },
+    {
+      "round": 23,
+      "train_loss": 0.015186054632423418,
+      "val_loss": 0.02335882527467927,
+      "update_norm_median": 0.9274099340652219,
+      "clipped_fraction": 0.3333333333333333,
+      "cumulative_mb": 123.367584
+    },
+    {
+      "round": 24,
+      "train_loss": 0.014996646930094575,
+      "val_loss": 0.021508774754882016,
+      "update_norm_median": 0.8388587471689292,
+      "clipped_fraction": 0.16666666666666666,
+      "cumulative_mb": 128.731392
+    },
+    {
+      "round": 25,
+      "train_loss": 0.0150056390917281,
+      "val_loss": 0.022135592329122968,
+      "update_norm_median": 0.8904318878842964,
+      "clipped_fraction": 0.16666666666666666,
+      "cumulative_mb": 134.0952
+    },
+    {
+      "round": 26,
+      "train_loss": 0.014819747720208382,
+      "val_loss": 0.02229983371118158,
+      "update_norm_median": 0.8289179705961824,
+      "clipped_fraction": 0.08333333333333333,
+      "cumulative_mb": 139.459008
+    },
+    {
+      "round": 27,
+      "train_loss": 0.014607518479700769,
+      "val_loss": 0.021241449424718135,
+      "update_norm_median": 0.8529145496471067,
+      "clipped_fraction": 0.16666666666666666,
+      "cumulative_mb": 144.822816
+    },
+    {
+      "round": 28,
+      "train_loss": 0.014538638437132987,
+      "val_loss": 0.021315935423168175,
+      "update_norm_median": 0.8678200579586386,
+      "clipped_fraction": 0.0,
+      "cumulative_mb": 150.186624
+    },
+    {
+      "round": 29,
+      "train_loss": 0.014379661779266162,
+      "val_loss": 0.024429432451792348,
+      "update_norm_median": 0.8882980785140743,
+      "clipped_fraction": 0.16666666666666666,
+      "cumulative_mb": 155.550432
+    },
+    {
+      "round": 30,
+      "train_loss": 0.014192877765084346,
+      "val_loss": 0.022494166798259566,
+      "update_norm_median": 0.8323588878614159,
+      "clipped_fraction": 0.25,
+      "cumulative_mb": 160.91424
+    }
+  ],
+  "test": {
+    "overall": {
+      "rmse": 15.144883155822754,
+      "mae": 11.522780418395996,
+      "nasa_score": 2006.990210379101,
+      "n": 459
+    },
+    "by_client": {
+      "FD001-1": {
+        "rmse": 11.27131462097168,
+        "mae": 7.614234447479248,
+        "nasa_score": 66.75988133096034,
+        "n": 25
+      },
+      "FD001-2": {
+        "rmse": 12.671259880065918,
+        "mae": 9.814249992370605,
+        "nasa_score": 67.71939983646753,
+        "n": 25
+      },
+      "FD001-3": {
+        "rmse": 14.41883373260498,
+        "mae": 10.258247375488281,
+        "nasa_score": 90.23440865565469,
+        "n": 25
+      },
+      "FD001-4": {
+        "rmse": 12.616226196289062,
+        "mae": 9.52438735961914,
+        "nasa_score": 54.55876914003227,
+        "n": 25
+      },
+      "FD002-1": {
+        "rmse": 16.21581268310547,
+        "mae": 12.71112060546875,
+        "nasa_score": 349.64852791243743,
+        "n": 65
+      },
+      "FD002-2": {
+        "rmse": 12.60252857208252,
+        "mae": 9.35361099243164,
+        "nasa_score": 141.79536513581172,
+        "n": 65
+      },
+      "FD002-3": {
+        "rmse": 12.908304214477539,
+        "mae": 10.68891716003418,
+        "nasa_score": 142.77207893485624,
+        "n": 65
+      },
+      "FD002-4": {
+        "rmse": 16.948326110839844,
+        "mae": 13.09060287475586,
+        "nasa_score": 330.98797476448203,
+        "n": 64
+      },
+      "FD003-1": {
+        "rmse": 17.806148529052734,
+        "mae": 14.113709449768066,
+        "nasa_score": 81.02557173308577,
+        "n": 25
+      },
+      "FD003-2": {
+        "rmse": 14.76965045928955,
+        "mae": 11.908064842224121,
+        "nasa_score": 85.98183124797866,
+        "n": 25
+      },
+      "FD003-3": {
+        "rmse": 21.004165649414062,
+        "mae": 15.983551979064941,
+        "nasa_score": 497.81793653343,
+        "n": 25
+      },
+      "FD003-4": {
+        "rmse": 17.74666404724121,
+        "mae": 13.670363426208496,
+        "nasa_score": 97.68846515390437,
+        "n": 25
+      }
+    },
+    "by_source": {
+      "FD001": {
+        "rmse": 12.793312072753906,
+        "mae": 9.302780151367188,
+        "nasa_score": 279.2724589631148,
+        "n": 100
+      },
+      "FD002": {
+        "rmse": 14.7867431640625,
+        "mae": 11.454771041870117,
+        "nasa_score": 965.2039467475873,
+        "n": 259
+      },
+      "FD003": {
+        "rmse": 17.96747589111328,
+        "mae": 13.918923377990723,
+        "nasa_score": 762.5138046683988,
+        "n": 100
+      }
+    }
+  },
+  "held_out": {
+    "mean": {
+      "rmse": 17.943939208984375,
+      "mae": 14.161323547363281,
+      "nasa_score": 1250.3283520127964,
+      "n": 248.0
+    },
+    "per_model": [
+      {
+        "rmse": 17.943939208984375,
+        "mae": 14.161323547363281,
+        "nasa_score": 1250.3283520127964,
+        "n": 248
+      }
+    ]
+  },
+  "mia_auc": 0.5775637996219282,
+  "seconds": 234.6,
+  "setup": {
+    "dataset": "cmapss",
+    "partition": "split",
+    "n_clients": 12,
+    "alpha": null,
+    "heterogeneity_js": 0.7272727272727273,
+    "sensors": [
+      "s2:T24",
+      "s3:T30",
+      "s4:T50",
+      "s7:P30",
+      "s8:Nf",
+      "s9:Nc",
+      "s11:Ps30",
+      "s12:phi",
+      "s13:NRf",
+      "s14:NRc",
+      "s15:BPR",
+      "s17:htBleed",
+      "s20:W31",
+      "s21:W32"
+    ],
+    "sensor_votes": {
+      "FD001-1": [
+        "s2",
+        "s3",
+        "s4",
+        "s7",
+        "s8",
+        "s9",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "s17",
+        "s20",
+        "s21"
+      ],
+      "FD001-2": [
+        "s2",
+        "s3",
+        "s4",
+        "s7",
+        "s8",
+        "s9",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "s17",
+        "s20",
+        "s21"
+      ],
+      "FD001-3": [
+        "s2",
+        "s3",
+        "s4",
+        "s7",
+        "s8",
+        "s9",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "s17",
+        "s20",
+        "s21"
+      ],
+      "FD001-4": [
+        "s2",
+        "s3",
+        "s4",
+        "s7",
+        "s8",
+        "s9",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "s17",
+        "s20",
+        "s21"
+      ],
+      "FD002-1": [
+        "s2",
+        "s3",
+        "s4",
+        "s7",
+        "s8",
+        "s9",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "s20",
+        "s21"
+      ],
+      "FD002-2": [
+        "s2",
+        "s3",
+        "s4",
+        "s7",
+        "s8",
+        "s9",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "s20",
+        "s21"
+      ],
+      "FD002-3": [
+        "s2",
+        "s3",
+        "s4",
+        "s7",
+        "s8",
+        "s9",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "s20",
+        "s21"
+      ],
+      "FD002-4": [
+        "s2",
+        "s3",
+        "s4",
+        "s7",
+        "s8",
+        "s9",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "s17",
+        "s20",
+        "s21"
+      ],
+      "FD003-1": [
+        "s2",
+        "s3",
+        "s4",
+        "s7",
+        "s8",
+        "s9",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s17"
+      ],
+      "FD003-2": [
+        "s2",
+        "s3",
+        "s4",
+        "s7",
+        "s8",
+        "s9",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s17"
+      ],
+      "FD003-3": [
+        "s2",
+        "s3",
+        "s4",
+        "s7",
+        "s8",
+        "s9",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s17"
+      ],
+      "FD003-4": [
+        "s2",
+        "s3",
+        "s4",
+        "s7",
+        "s8",
+        "s9",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s17"
+      ]
+    },
+    "condition_norm": true,
+    "held_out": "FD004",
+    "clients": {
+      "FD001-1": {
+        "sources": [
+          "FD001"
+        ],
+        "fault_modes": [
+          "HPC degradation"
+        ],
+        "operating_conditions": [
+          0
+        ],
+        "train_engines": 20,
+        "val_engines": 5,
+        "test_engines": 25,
+        "train_windows": 3307,
+        "val_windows": 840
+      },
+      "FD001-2": {
+        "sources": [
+          "FD001"
+        ],
+        "fault_modes": [
+          "HPC degradation"
+        ],
+        "operating_conditions": [
+          0
+        ],
+        "train_engines": 20,
+        "val_engines": 5,
+        "test_engines": 25,
+        "train_windows": 3748,
+        "val_windows": 907
+      },
+      "FD001-3": {
+        "sources": [
+          "FD001"
+        ],
+        "fault_modes": [
+          "HPC degradation"
+        ],
+        "operating_conditions": [
+          0
+        ],
+        "train_engines": 20,
+        "val_engines": 5,
+        "test_engines": 25,
+        "train_windows": 3500,
+        "val_windows": 879
+      },
+      "FD001-4": {
+        "sources": [
+          "FD001"
+        ],
+        "fault_modes": [
+          "HPC degradation"
+        ],
+        "operating_conditions": [
+          0
+        ],
+        "train_engines": 20,
+        "val_engines": 5,
+        "test_engines": 25,
+        "train_windows": 3569,
+        "val_windows": 981
+      },
+      "FD002-1": {
+        "sources": [
+          "FD002"
+        ],
+        "fault_modes": [
+          "HPC degradation"
+        ],
+        "operating_conditions": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "train_engines": 52,
+        "val_engines": 13,
+        "test_engines": 65,
+        "train_windows": 8907,
+        "val_windows": 2271
+      },
+      "FD002-2": {
+        "sources": [
+          "FD002"
+        ],
+        "fault_modes": [
+          "HPC degradation"
+        ],
+        "operating_conditions": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "train_engines": 52,
+        "val_engines": 13,
+        "test_engines": 65,
+        "train_windows": 8920,
+        "val_windows": 2400
+      },
+      "FD002-3": {
+        "sources": [
+          "FD002"
+        ],
+        "fault_modes": [
+          "HPC degradation"
+        ],
+        "operating_conditions": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "train_engines": 52,
+        "val_engines": 13,
+        "test_engines": 65,
+        "train_windows": 9503,
+        "val_windows": 2368
+      },
+      "FD002-4": {
+        "sources": [
+          "FD002"
+        ],
+        "fault_modes": [
+          "HPC degradation"
+        ],
+        "operating_conditions": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "train_engines": 52,
+        "val_engines": 13,
+        "test_engines": 64,
+        "train_windows": 9355,
+        "val_windows": 2495
+      },
+      "FD003-1": {
+        "sources": [
+          "FD003"
+        ],
+        "fault_modes": [
+          "Fan degradation",
+          "HPC degradation"
+        ],
+        "operating_conditions": [
+          0
+        ],
+        "train_engines": 20,
+        "val_engines": 5,
+        "test_engines": 25,
+        "train_windows": 4335,
+        "val_windows": 1438
+      },
+      "FD003-2": {
+        "sources": [
+          "FD003"
+        ],
+        "fault_modes": [
+          "Fan degradation",
+          "HPC degradation"
+        ],
+        "operating_conditions": [
+          0
+        ],
+        "train_engines": 20,
+        "val_engines": 5,
+        "test_engines": 25,
+        "train_windows": 3983,
+        "val_windows": 1109
+      },
+      "FD003-3": {
+        "sources": [
+          "FD003"
+        ],
+        "fault_modes": [
+          "Fan degradation",
+          "HPC degradation"
+        ],
+        "operating_conditions": [
+          0
+        ],
+        "train_engines": 20,
+        "val_engines": 5,
+        "test_engines": 25,
+        "train_windows": 4117,
+        "val_windows": 866
+      },
+      "FD003-4": {
+        "sources": [
+          "FD003"
+        ],
+        "fault_modes": [
+          "Fan degradation",
+          "HPC degradation"
+        ],
+        "operating_conditions": [
+          0
+        ],
+        "train_engines": 20,
+        "val_engines": 5,
+        "test_engines": 25,
+        "train_windows": 4824,
+        "val_windows": 1148
+      }
+    }
+  },
+  "study": "cmapss_dp",
+  "variant": "12clients_sigma0.1",
+  "dataset": "cmapss",
+  "overrides": {
+    "cmapss": {
+      "n_clients": 12,
+      "partition": "split"
+    },
+    "train": {
+      "dp_clip": 1.0,
+      "dp_noise_multiplier": 0.1,
+      "secure_aggregation": true
+    }
+  },
+  "device": "mps"
+}

@@ -1,0 +1,98 @@
+{
+  "model1": {
+    "entities": {
+      "Component": 4,
+      "FailureMode": 4,
+      "MaintenanceAction": 4,
+      "Sensor": 4,
+      "MachineModel": 1,
+      "Machine": 16,
+      "ErrorCode": 5
+    },
+    "facts": {
+      "AFFECTS": 4,
+      "MITIGATED_BY": 4,
+      "HAS_SYMPTOM": 9,
+      "TARGETS": 4,
+      "HAS_COMPONENT": 4,
+      "HAS_SENSOR": 4,
+      "INSTANCE_OF": 16,
+      "EXPERIENCED": 55,
+      "PRECEDES": 12
+    },
+    "n_entities": 38,
+    "n_facts": 112
+  },
+  "model3": {
+    "entities": {
+      "Component": 4,
+      "FailureMode": 4,
+      "MaintenanceAction": 4,
+      "Sensor": 4,
+      "MachineModel": 1,
+      "Machine": 35,
+      "ErrorCode": 4
+    },
+    "facts": {
+      "AFFECTS": 4,
+      "MITIGATED_BY": 3,
+      "HAS_SYMPTOM": 3,
+      "TARGETS": 4,
+      "HAS_COMPONENT": 4,
+      "HAS_SENSOR": 4,
+      "INSTANCE_OF": 35,
+      "EXPERIENCED": 79,
+      "PRECEDES": 10
+    },
+    "n_entities": 56,
+    "n_facts": 146
+  },
+  "model4": {
+    "entities": {
+      "Component": 4,
+      "FailureMode": 4,
+      "MaintenanceAction": 4,
+      "Sensor": 4,
+      "MachineModel": 1,
+      "Machine": 32,
+      "ErrorCode": 4
+    },
+    "facts": {
+      "AFFECTS": 4,
+      "MITIGATED_BY": 3,
+      "HAS_SYMPTOM": 6,
+      "TARGETS": 4,
+      "HAS_COMPONENT": 4,
+      "HAS_SENSOR": 4,
+      "INSTANCE_OF": 32,
+      "EXPERIENCED": 62,
+      "PRECEDES": 8
+    },
+    "n_entities": 53,
+    "n_facts": 127
+  },
+  "model2": {
+    "entities": {
+      "Component": 4,
+      "FailureMode": 4,
+      "MaintenanceAction": 4,
+      "Sensor": 4,
+      "MachineModel": 1,
+      "Machine": 17,
+      "ErrorCode": 5
+    },
+    "facts": {
+      "AFFECTS": 4,
+      "MITIGATED_BY": 4,
+      "HAS_SYMPTOM": 8,
+      "TARGETS": 4,
+      "HAS_COMPONENT": 4,
+      "HAS_SENSOR": 4,
+      "INSTANCE_OF": 17,
+      "EXPERIENCED": 52,
+      "PRECEDES": 10
+    },
+    "n_entities": 39,
+    "n_facts": 107
+  }
+}

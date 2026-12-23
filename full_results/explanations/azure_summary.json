@@ -1,0 +1,69 @@
+{
+  "dataset": "azure",
+  "backend": "ollama:qwen2.5:3b",
+  "n_samples": 5,
+  "conditions": {
+    "kg": {
+      "valid_json": 1.0,
+      "hallucination_rate": 0.0,
+      "has_hallucination": 0.0,
+      "citation_validity": 1.0,
+      "prediction_faithful": 1.0,
+      "action_precision": 1.0,
+      "n_actions": 1.0,
+      "n": 5
+    },
+    "no_kg": {
+      "valid_json": 1.0,
+      "hallucination_rate": 0.05,
+      "has_hallucination": 0.2,
+      "citation_validity": 1.0,
+      "prediction_faithful": 1.0,
+      "action_precision": 0.4,
+      "n_actions": 1.0,
+      "n": 5
+    },
+    "template": {
+      "valid_json": 1.0,
+      "hallucination_rate": 0.0,
+      "has_hallucination": 0.0,
+      "citation_validity": 1.0,
+      "prediction_faithful": 1.0,
+      "action_precision": 1.0,
+      "n_actions": 1.0,
+      "n": 5
+    }
+  },
+  "tests": {
+    "kg_vs_no_kg": {
+      "n_pairs": 5,
+      "wilcoxon_p": 1.0,
+      "mcnemar_p": 1.0,
+      "discordant": [
+        0,
+        1
+      ],
+      "action_wilcoxon_p": 0.25,
+      "action_mcnemar_p": 0.25,
+      "action_discordant": [
+        3,
+        0
+      ]
+    },
+    "kg_vs_template": {
+      "n_pairs": 5,
+      "wilcoxon_p": 1.0,
+      "mcnemar_p": 1.0,
+      "discordant": [
+        0,
+        0
+      ],
+      "action_wilcoxon_p": 1.0,
+      "action_mcnemar_p": 1.0,
+      "action_discordant": [
+        0,
+        0
+      ]
+    }
+  }
+}
